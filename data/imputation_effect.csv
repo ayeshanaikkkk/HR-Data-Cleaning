@@ -1,0 +1,5 @@
+Column,Imputed,Mean_observed_only,Mean_after_imputation
+Annual_Salary_INR,50,1003524.21,1001177.0
+Engagement_Score,69,71.2,71.27
+Training_Hours,50,31.78,31.77
+Absence_Days,38,4.76,4.76

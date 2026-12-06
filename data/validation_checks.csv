@@ -1,0 +1,14 @@
+Check,Result
+Employee_ID is unique,PASS
+Employee_ID matches EMP####,PASS
+No missing department or salary,PASS
+Salary is positive,PASS
+Age within 18-70 where known,PASS
+Rating within 1-5 where known,PASS
+Engagement within 0-100,PASS
+Absence days within 0-260,PASS
+No hire date after snapshot,PASS
+No exit before hire,PASS
+Active staff have no exit date,PASS
+Aged 18 or over at hire,PASS
+Job title agrees with department,PASS

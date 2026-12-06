@@ -1,0 +1,45 @@
+Step,Column,Issue,Action,Records_Affected
+Standardise,All text,Leading/trailing spaces,Trimmed,304
+Missing,Gender,Blank or placeholder text,Converted to true missing,31
+Missing,Date_of_Birth,Blank or placeholder text,Converted to true missing,15
+Missing,Age,Blank or placeholder text,Converted to true missing,44
+Missing,Department,Blank or placeholder text,Converted to true missing,15
+Missing,Location,Blank or placeholder text,Converted to true missing,23
+Missing,Education,Blank or placeholder text,Converted to true missing,41
+Missing,Annual_Salary_INR,Blank or placeholder text,Converted to true missing,42
+Missing,Performance_Rating,Blank or placeholder text,Converted to true missing,51
+Missing,Engagement_Score,Blank or placeholder text,Converted to true missing,62
+Missing,Training_Hours,Blank or placeholder text,Converted to true missing,53
+Missing,Absence_Days,Blank or placeholder text,Converted to true missing,33
+Standardise,Employee_ID,Lower-case ID,Upper-cased,15
+Standardise,Full_Name,Inconsistent casing,Title case,99
+Standardise,Gender,Variant spellings/abbreviations,Mapped to one canonical label,154
+Standardise,Department,Variant spellings/abbreviations,Mapped to one canonical label,185
+Standardise,Location,Variant spellings/abbreviations,Mapped to one canonical label,168
+Standardise,Education,Variant spellings/abbreviations,Mapped to one canonical label,182
+Standardise,Employment_Status,Variant spellings/abbreviations,Mapped to one canonical label,186
+Duplicates,All columns,"Repeated rows (25 exact in raw, rest differ in format)",Kept first copy,40
+Data types,Date_of_Birth,Non-ISO date format,Parsed to datetime,409
+Data types,Hire_Date,Non-ISO date format,Parsed to datetime,434
+Data types,Termination_Date,Non-ISO date format,Parsed to datetime,70
+Data types,Annual_Salary_INR,Salary stored as formatted text,Converted to rupees,191
+Data types,Performance_Rating,Rating written as a word,Converted to number,17
+Validity,Performance_Rating,Outside 1-5 scale,Set to missing,11
+Validity,Engagement_Score,Outside 0-100 scale,Set to missing,9
+Validity,Absence_Days,Negative or above working days in a year,Set to missing,8
+Validity,Annual_Salary_INR,Zero or negative salary,Set to missing,4
+Validity,Annual_Salary_INR,More than 5x or under 0.2x peer median,Set to missing,6
+Consistency,Hire_Date,Hire date after snapshot date,Set to missing and flagged (not guessed),5
+Consistency,Termination_Date,Exit date before hire date,Set to missing and flagged,5
+Consistency,Employment_Status,Marked Active but has an exit date,Changed to Terminated,10
+Consistency,Age,Recorded age disagrees with date of birth,Replaced with calculated age,14
+Missing,Age,Missing age with known date of birth,Calculated,39
+Missing,Department,Missing department,Recovered from job title,15
+Missing,Gender,Value not available,Labelled 'Not Specified',30
+Missing,Location,Value not available,Labelled 'Not Specified',20
+Missing,Education,Value not available,Labelled 'Not Specified',40
+Missing,Annual_Salary_INR,Missing or invalidated value,Imputed with department + level median,50
+Missing,Engagement_Score,Missing or invalidated value,Imputed with department median,69
+Missing,Training_Hours,Missing or invalidated value,Imputed with department median,50
+Missing,Absence_Days,Missing or invalidated value,Imputed with department median,38
+Missing,Performance_Rating,Missing or invalid rating,Left missing by design,61

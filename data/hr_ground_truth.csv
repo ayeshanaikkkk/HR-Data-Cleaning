@@ -1,0 +1,1001 @@
+Employee_ID,Full_Name,Gender,Date_of_Birth,Age,Department,Job_Title,Job_Level,Location,Education,Hire_Date,Termination_Date,Employment_Status,Annual_Salary_INR,Performance_Rating,Engagement_Score,Training_Hours,Absence_Days
+EMP1001,Maria Kaur,Female,1990-10-31,36,Operations,Operations Analyst,2,Bengaluru,Bachelor's,2016-05-30,2021-12-23,Terminated,708000,4,83,33,4
+EMP1002,Sneha Iyer,Female,1990-03-23,36,Operations,Senior Operations Analyst,3,Delhi,Diploma,2021-06-30,,Active,1072000,4,79,58,4
+EMP1003,Riya Verma,Female,1998-06-15,28,Engineering,Software Engineer,2,Mumbai,Master's,2022-11-23,,Active,925000,4,76,35,3
+EMP1004,Aditya Gupta,Male,1997-08-23,29,Operations,Senior Operations Analyst,3,Delhi,Bachelor's,2020-08-21,,Active,833000,3,67,34,3
+EMP1005,Imran Menon,Male,1998-04-04,28,Sales,Junior Sales Executive,1,Mumbai,Bachelor's,2019-12-21,,Active,428000,2,67,40,3
+EMP1006,Neha Mehta,Female,1987-03-18,39,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2024-05-11,,Active,1426000,2,48,15,9
+EMP1007,Aditya Singh,Male,1981-07-16,45,Engineering,Lead Software Engineer,4,Chennai,Master's,2016-04-24,,Active,2140000,3,72,32,4
+EMP1008,Maria Das,Female,1992-04-01,34,Marketing,Marketing Specialist,2,Delhi,Bachelor's,2025-06-04,,Active,694000,3,55,20,6
+EMP1009,Pooja Gupta,Female,1996-07-29,30,Engineering,Software Engineer,2,Mumbai,Bachelor's,2019-04-01,2022-08-28,Terminated,849000,4,74,53,3
+EMP1010,Sneha Bose,Female,1983-05-16,43,Engineering,Software Engineer,2,Mumbai,Bachelor's,2022-02-26,,Active,896000,3,63,37,7
+EMP1011,Riya Menon,Female,1992-07-06,34,Sales,Senior Sales Executive,3,Mumbai,Bachelor's,2021-12-16,2025-08-18,Terminated,1476000,3,68,27,7
+EMP1012,Pooja Mehta,Female,1997-11-24,29,Engineering,Junior Software Engineer,1,Mumbai,Master's,2021-06-11,2023-02-14,Terminated,603000,4,62,32,3
+EMP1013,Diya Bose,Female,1983-05-28,43,Marketing,Senior Marketing Specialist,3,Chennai,Bachelor's,2022-07-03,,Active,1172000,1,85,55,5
+EMP1014,Pooja Reddy,Female,2000-10-23,26,Operations,Senior Operations Analyst,3,Delhi,Bachelor's,2025-02-19,,Active,1167000,4,74,11,4
+EMP1015,Imran Menon,Male,1999-07-26,27,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2025-11-24,,Active,531000,3,56,29,2
+EMP1016,Kavya Kaur,Female,1989-10-02,37,Finance,Senior Financial Analyst,3,Bengaluru,Bachelor's,2014-06-22,,Active,1766000,4,96,51,2
+EMP1017,Sneha Menon,Female,1992-10-23,34,Marketing,Junior Marketing Specialist,1,Mumbai,Master's,2026-01-31,,Active,441000,2,66,28,7
+EMP1018,Aditya Mehta,Male,1991-12-14,34,Engineering,Software Engineer,2,Delhi,Bachelor's,2019-01-01,,Active,865000,3,83,39,8
+EMP1019,Priya Das,Female,1994-06-02,32,Operations,Junior Operations Analyst,1,Bengaluru,Master's,2017-06-06,2026-06-19,Terminated,379000,2,53,26,8
+EMP1020,Aditya Das,Male,2004-03-31,22,Marketing,Marketing Specialist,2,Bengaluru,Bachelor's,2026-04-25,,Active,589000,4,90,36,6
+EMP1021,Vivaan Gupta,Male,1993-12-30,32,Sales,Sales Executive,2,Pune,Bachelor's,2016-05-05,,Active,680000,3,72,42,7
+EMP1022,Arjun Mehta,Male,1989-10-27,37,Finance,Senior Financial Analyst,3,Bengaluru,Master's,2020-01-06,,Active,1302000,3,56,4,7
+EMP1023,Diya Reddy,Female,2001-08-14,25,Customer Support,Junior Support Associate,1,Hyderabad,Diploma,2025-01-05,,Active,311000,3,78,8,6
+EMP1024,Diya Rao,Female,1990-10-21,36,Human Resources,Senior HR Specialist,3,Delhi,Master's,2024-11-24,,Active,971000,4,71,42,4
+EMP1025,Vivaan Kaur,Male,1985-10-06,41,Customer Support,Senior Support Associate,3,Pune,Bachelor's,2021-04-01,,Active,874000,5,84,48,5
+EMP1026,Arjun Joshi,Male,1984-10-15,42,Marketing,Marketing Specialist,2,Hyderabad,Bachelor's,2024-12-25,2026-10-25,Terminated,740000,3,62,13,2
+EMP1027,Priya Khan,Female,1988-10-27,38,Sales,Sales Executive,2,Hyderabad,Master's,2018-04-07,,Active,852000,4,64,32,8
+EMP1028,Aarav Das,Male,1990-08-09,36,Operations,Operations Analyst,2,Delhi,Bachelor's,2025-12-03,,Active,713000,2,47,28,6
+EMP1029,Joseph Bose,Male,1979-07-02,47,Customer Support,Head - Support Associate,5,Delhi,Bachelor's,2022-02-21,,Active,2335000,4,82,24,7
+EMP1030,Maria Sharma,Female,1988-11-27,38,Engineering,Senior Software Engineer,3,Hyderabad,Bachelor's,2019-08-22,2023-02-04,Terminated,1350000,3,81,3,5
+EMP1031,Rahul Kaur,Male,2003-09-09,23,Operations,Junior Operations Analyst,1,Pune,Master's,2025-05-21,,Active,379000,4,72,23,4
+EMP1032,Nikhil Menon,Male,1985-07-13,41,Sales,Lead Sales Executive,4,Pune,Bachelor's,2024-02-13,,Active,1597000,3,69,35,11
+EMP1033,Nikhil Kulkarni,Male,1998-06-22,28,Operations,Operations Analyst,2,Pune,Master's,2020-03-08,,Active,606000,5,63,17,7
+EMP1034,Rohan Menon,Male,1987-06-24,39,Marketing,Senior Marketing Specialist,3,Pune,Master's,2014-07-22,2015-04-24,Terminated,1203000,2,57,17,5
+EMP1035,Rohan Rao,Male,1987-03-03,39,Marketing,Senior Marketing Specialist,3,Hyderabad,Master's,2020-10-19,,Active,1086000,4,56,28,3
+EMP1036,Joseph Gupta,Male,1986-07-28,40,Sales,Senior Sales Executive,3,Hyderabad,Doctorate,2018-11-03,,Active,1030000,3,53,34,4
+EMP1037,Maria Joshi,Female,2001-12-19,24,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2024-12-14,,Active,535000,3,53,13,7
+EMP1038,Rahul Rao,Male,1984-05-20,42,Engineering,Lead Software Engineer,4,Delhi,Doctorate,2025-11-07,,Active,2142000,4,71,26,5
+EMP1039,Arjun Kaur,Male,1990-08-17,36,Engineering,Lead Software Engineer,4,Pune,Diploma,2026-02-21,,Active,2015000,2,64,45,5
+EMP1040,Rahul Das,Male,1986-08-10,40,Engineering,Lead Software Engineer,4,Pune,Master's,2025-02-07,,Active,2254000,3,81,5,5
+EMP1041,Joseph Kulkarni,Male,1989-04-27,37,Sales,Senior Sales Executive,3,Bengaluru,Bachelor's,2026-01-18,2026-02-22,Terminated,916000,1,70,46,5
+EMP1042,Vivaan Shah,Non-binary,1985-09-02,41,Operations,Lead Operations Analyst,4,Pune,Bachelor's,2013-02-16,,Active,1744000,3,74,47,3
+EMP1043,Siddharth Gupta,Male,2000-02-12,26,Sales,Junior Sales Executive,1,Chennai,Bachelor's,2023-07-26,,Active,451000,4,77,19,3
+EMP1044,Vivaan Bose,Male,1977-07-14,49,Engineering,Head - Software Engineer,5,Mumbai,Diploma,2024-11-13,,Active,3305000,4,80,37,1
+EMP1045,Arjun Joshi,Male,1992-08-24,34,Finance,Junior Financial Analyst,1,Pune,Master's,2015-12-28,,Active,539000,3,69,17,2
+EMP1046,Neha Gupta,Female,1995-12-28,30,Operations,Operations Analyst,2,Delhi,Bachelor's,2025-12-02,,Active,758000,3,58,7,8
+EMP1047,Vivaan Nair,Male,1989-12-19,36,Customer Support,Lead Support Associate,4,Chennai,Bachelor's,2019-04-18,,Active,1642000,4,74,34,6
+EMP1048,Aarav Chatterjee,Male,1992-02-28,34,Engineering,Software Engineer,2,Pune,Diploma,2025-01-25,,Active,894000,4,76,24,3
+EMP1049,Joseph Nair,Male,2003-09-05,23,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2026-08-02,,Active,533000,3,70,35,5
+EMP1050,Karan Iyer,Male,2004-03-08,22,Marketing,Junior Marketing Specialist,1,Bengaluru,Bachelor's,2026-03-27,,Active,385000,3,75,14,5
+EMP1051,Imran Iyer,Male,1997-01-28,29,Customer Support,Junior Support Associate,1,Mumbai,Master's,2025-05-11,,Active,362000,3,84,38,5
+EMP1052,Aditya Chatterjee,Male,1994-07-12,32,Marketing,Marketing Specialist,2,Bengaluru,Master's,2020-12-09,,Active,739000,2,71,18,2
+EMP1053,Karan Kulkarni,Male,1991-06-11,35,Customer Support,Support Associate,2,Chennai,Master's,2025-10-04,,Active,339000,3,53,37,3
+EMP1054,Arjun Bose,Male,1990-04-15,36,Operations,Senior Operations Analyst,3,Pune,Doctorate,2014-12-26,,Active,989000,5,73,43,1
+EMP1055,Kavya Khan,Female,1990-11-30,36,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2017-02-23,,Active,833000,3,55,35,7
+EMP1056,Diya Fernandes,Female,1986-03-18,40,Finance,Financial Analyst,2,Hyderabad,Master's,2021-04-27,,Active,869000,3,69,23,3
+EMP1057,Ananya Menon,Female,1986-05-31,40,Human Resources,Senior HR Specialist,3,Chennai,Bachelor's,2022-03-25,,Active,955000,3,71,29,4
+EMP1058,Siddharth Chatterjee,Male,1991-05-06,35,Marketing,Senior Marketing Specialist,3,Hyderabad,Bachelor's,2018-04-26,,Active,1208000,4,70,32,7
+EMP1059,Maria Chatterjee,Female,2000-07-10,26,Sales,Junior Sales Executive,1,Pune,Master's,2022-02-20,,Active,603000,5,66,50,2
+EMP1060,Aarav Patel,Male,1986-04-08,40,Finance,Financial Analyst,2,Delhi,Master's,2014-08-27,,Active,780000,3,68,19,4
+EMP1061,Karan Rao,Male,1978-02-16,48,Finance,Lead Financial Analyst,4,Mumbai,Bachelor's,2017-05-16,2018-02-10,Terminated,1658000,4,82,29,7
+EMP1062,Neha Joshi,Female,1975-04-07,51,Human Resources,Head - HR Specialist,5,Delhi,Master's,2022-05-07,,Active,2448000,2,57,48,7
+EMP1063,Karan Patel,Male,1998-05-31,28,Engineering,Software Engineer,2,Hyderabad,Master's,2026-05-23,2026-07-05,Terminated,889000,4,73,7,4
+EMP1064,Rohan Nair,Male,1993-09-19,33,Operations,Operations Analyst,2,Hyderabad,Master's,2020-10-14,,Active,693000,3,75,27,5
+EMP1065,Joseph Singh,Male,1993-09-16,33,Sales,Sales Executive,2,Hyderabad,Bachelor's,2015-06-25,,Active,626000,3,60,22,3
+EMP1066,Diya Shah,Female,1994-08-19,32,Finance,Financial Analyst,2,Pune,Bachelor's,2022-03-21,,Active,672000,4,84,22,1
+EMP1067,Aditya Kulkarni,Male,1984-08-25,42,Engineering,Lead Software Engineer,4,Chennai,Diploma,2015-03-20,,Active,2876000,3,90,17,3
+EMP1068,Rahul Shah,Male,1998-04-10,28,Sales,Junior Sales Executive,1,Delhi,Bachelor's,2020-11-15,,Active,424000,3,68,23,2
+EMP1069,Pooja Mehta,Non-binary,1991-08-28,35,Finance,Junior Financial Analyst,1,Bengaluru,Bachelor's,2013-06-10,,Active,516000,3,64,39,7
+EMP1070,Imran Khan,Male,1995-09-14,31,Finance,Junior Financial Analyst,1,Delhi,Bachelor's,2024-11-07,2026-07-07,Terminated,476000,3,66,10,6
+EMP1071,Imran Nair,Male,1994-05-23,32,Sales,Sales Executive,2,Pune,Master's,2025-09-22,,Active,740000,4,67,40,4
+EMP1072,Aarav Patel,Male,1993-05-12,33,Customer Support,Support Associate,2,Pune,Master's,2019-06-17,,Active,412000,3,78,33,6
+EMP1073,Joseph Das,Male,1992-09-05,34,Operations,Operations Analyst,2,Chennai,Bachelor's,2014-05-15,,Active,470000,4,81,41,6
+EMP1074,Arjun Kaur,Male,1987-01-19,39,Operations,Senior Operations Analyst,3,Delhi,Bachelor's,2016-04-13,,Active,931000,1,54,32,5
+EMP1075,Isha Verma,Female,1999-05-31,27,Engineering,Software Engineer,2,Hyderabad,Master's,2021-03-24,,Active,877000,4,67,37,3
+EMP1076,Fatima Gupta,Female,1985-04-10,41,Engineering,Senior Software Engineer,3,Mumbai,Master's,2019-01-04,2026-02-25,Terminated,1523000,5,76,26,3
+EMP1077,Kavya Gupta,Female,1995-11-10,31,Customer Support,Support Associate,2,Pune,Master's,2021-09-14,,Active,580000,2,69,13,9
+EMP1078,Fatima Bose,Female,1987-03-16,39,Sales,Sales Executive,2,Bengaluru,Bachelor's,2025-08-08,,Active,599000,3,89,39,4
+EMP1079,Pooja Joshi,Female,2000-11-18,26,Engineering,Junior Software Engineer,1,Mumbai,Master's,2026-01-12,,Active,706000,3,54,47,3
+EMP1080,Isha Khan,Female,1995-10-18,31,Customer Support,Support Associate,2,Bengaluru,Bachelor's,2021-06-09,,Active,568000,3,77,29,3
+EMP1081,Karan Fernandes,Male,2004-06-27,22,Marketing,Marketing Specialist,2,Hyderabad,Bachelor's,2026-09-01,,Active,700000,3,73,60,5
+EMP1082,Sneha Khan,Female,1994-09-22,32,Operations,Operations Analyst,2,Chennai,Bachelor's,2017-06-24,,Active,674000,3,80,32,5
+EMP1083,Arjun Iyer,Male,1989-12-20,36,Finance,Senior Financial Analyst,3,Delhi,Bachelor's,2015-11-22,2018-12-15,Terminated,1277000,5,83,41,2
+EMP1084,Vivaan Mehta,Male,1997-08-18,29,Engineering,Software Engineer,2,Delhi,Master's,2023-10-04,,Active,784000,4,82,18,3
+EMP1085,Aarav Mehta,Male,2004-01-08,22,Sales,Sales Executive,2,Pune,Bachelor's,2026-02-14,,Active,613000,3,72,23,9
+EMP1086,Meera Chatterjee,Female,1990-08-13,36,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2019-06-17,,Active,985000,3,53,21,7
+EMP1087,Maria Sharma,Female,1992-09-11,34,Marketing,Marketing Specialist,2,Pune,Bachelor's,2024-03-31,2025-12-15,Terminated,782000,3,78,30,5
+EMP1088,Pooja Shah,Female,1989-12-11,36,Customer Support,Support Associate,2,Pune,Bachelor's,2020-05-03,,Active,527000,4,85,5,1
+EMP1089,Rohan Iyer,Male,1993-02-03,33,Marketing,Senior Marketing Specialist,3,Mumbai,Bachelor's,2025-02-02,,Active,965000,3,56,30,8
+EMP1090,Pooja Kulkarni,Female,1999-07-09,27,Sales,Junior Sales Executive,1,Hyderabad,Bachelor's,2024-01-18,,Active,448000,4,76,24,4
+EMP1091,Isha Verma,Female,1986-08-27,40,Engineering,Senior Software Engineer,3,Mumbai,Diploma,2024-05-14,,Active,1639000,4,63,22,7
+EMP1092,Rahul Das,Male,2002-07-01,24,Operations,Senior Operations Analyst,3,Chennai,Master's,2026-06-02,,Active,960000,3,83,38,10
+EMP1093,Imran Bose,Male,1996-07-11,30,Customer Support,Junior Support Associate,1,Chennai,Master's,2021-04-25,,Active,332000,4,73,13,3
+EMP1094,Rohan Kulkarni,Male,1992-04-27,34,Engineering,Senior Software Engineer,3,Delhi,Master's,2020-05-24,2023-05-22,Terminated,1350000,4,59,15,5
+EMP1095,Vivaan Singh,Male,2003-06-25,23,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2025-06-13,,Active,611000,4,73,25,6
+EMP1096,Aarav Gupta,Male,1992-06-22,34,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2024-05-07,2024-09-22,Terminated,545000,5,80,31,4
+EMP1097,Riya Patel,Female,2002-02-06,24,Sales,Junior Sales Executive,1,Chennai,Master's,2024-07-15,2025-03-20,Terminated,420000,3,73,26,5
+EMP1098,Pooja Khan,Female,1978-03-29,48,Marketing,Senior Marketing Specialist,3,Hyderabad,Bachelor's,2024-06-14,2026-01-06,Terminated,1120000,4,63,42,6
+EMP1099,Neha Gupta,Female,1988-11-04,38,Marketing,Senior Marketing Specialist,3,Bengaluru,Bachelor's,2012-12-19,,Active,851000,3,60,40,5
+EMP1100,Pooja Chatterjee,Female,1995-05-22,31,Engineering,Software Engineer,2,Mumbai,Bachelor's,2019-07-17,2021-03-11,Terminated,949000,2,62,27,9
+EMP1101,Meera Menon,Female,1990-11-27,36,Engineering,Software Engineer,2,Mumbai,Bachelor's,2012-01-26,,Active,810000,4,82,42,8
+EMP1102,Rohan Kaur,Male,1986-09-18,40,Finance,Financial Analyst,2,Chennai,Bachelor's,2014-10-11,,Active,617000,2,65,19,2
+EMP1103,Diya Iyer,Female,1990-11-27,36,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2025-12-08,,Active,691000,1,74,44,4
+EMP1104,Siddharth Das,Male,2000-04-26,26,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2026-01-26,,Active,641000,5,64,41,2
+EMP1105,Imran Singh,Male,1995-04-18,31,Sales,Senior Sales Executive,3,Hyderabad,Bachelor's,2019-02-12,,Active,1162000,4,69,13,4
+EMP1106,Isha Menon,Female,1994-04-27,32,Customer Support,Junior Support Associate,1,Mumbai,Bachelor's,2021-02-19,2026-08-22,Terminated,337000,4,46,46,4
+EMP1107,Neha Gupta,Female,1998-12-17,27,Engineering,Senior Software Engineer,3,Pune,Bachelor's,2023-09-12,,Active,1572000,3,53,27,7
+EMP1108,Vivaan Patel,Male,2000-04-13,26,Customer Support,Support Associate,2,Bengaluru,Bachelor's,2021-12-24,2024-03-31,Terminated,529000,4,77,11,6
+EMP1109,Karan Gupta,Male,1995-08-26,31,Customer Support,Support Associate,2,Mumbai,Bachelor's,2025-04-01,,Active,510000,2,62,33,4
+EMP1110,Sneha Gupta,Female,1993-06-25,33,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2017-09-15,,Active,821000,3,62,16,5
+EMP1111,Karan Joshi,Male,1991-12-13,34,Operations,Senior Operations Analyst,3,Delhi,Doctorate,2014-03-02,2018-11-21,Terminated,1009000,3,59,46,5
+EMP1112,Joseph Chatterjee,Male,1994-11-14,32,Customer Support,Support Associate,2,Chennai,Bachelor's,2025-10-08,,Active,447000,5,65,39,4
+EMP1113,Isha Shah,Female,1997-08-29,29,Sales,Junior Sales Executive,1,Mumbai,Bachelor's,2022-05-05,,Active,487000,3,89,23,6
+EMP1114,Sneha Iyer,Female,1983-04-01,43,Marketing,Junior Marketing Specialist,1,Pune,Master's,2015-09-04,2019-01-24,Terminated,359000,5,97,35,2
+EMP1115,Vivaan Kulkarni,Male,1995-04-28,31,Finance,Junior Financial Analyst,1,Bengaluru,Bachelor's,2024-02-25,2026-10-06,Terminated,405000,3,70,33,3
+EMP1116,Aarav Joshi,Male,1984-07-27,42,Engineering,Senior Software Engineer,3,Bengaluru,Master's,2012-12-26,,Active,1463000,3,78,33,6
+EMP1117,Manish Joshi,Male,1999-03-01,27,Finance,Junior Financial Analyst,1,Mumbai,Bachelor's,2022-06-10,,Active,501000,4,84,34,5
+EMP1118,Nikhil Das,Male,1998-06-15,28,Sales,Sales Executive,2,Hyderabad,Master's,2024-12-28,,Active,759000,2,88,27,7
+EMP1119,Ananya Verma,Female,1996-07-05,30,Customer Support,Junior Support Associate,1,Hyderabad,Bachelor's,2023-05-14,2025-12-11,Terminated,344000,3,62,19,6
+EMP1120,Imran Rao,Male,1979-05-31,47,Engineering,Head - Software Engineer,5,Bengaluru,Master's,2022-02-02,,Active,3514000,5,74,22,2
+EMP1121,Priya Mehta,Female,1991-04-25,35,Customer Support,Support Associate,2,Bengaluru,Master's,2025-10-27,2026-01-07,Terminated,426000,3,70,31,4
+EMP1122,Aditya Patel,Male,1993-09-24,33,Sales,Sales Executive,2,Pune,Master's,2024-06-03,,Active,758000,4,81,45,4
+EMP1123,Diya Sharma,Female,1975-05-23,51,Human Resources,Head - HR Specialist,5,Hyderabad,Master's,2026-06-21,,Active,2410000,2,66,23,5
+EMP1124,Siddharth Verma,Male,1987-11-24,39,Operations,Senior Operations Analyst,3,Delhi,Master's,2023-12-18,,Active,915000,4,72,47,4
+EMP1125,Siddharth Nair,Male,1998-01-15,28,Human Resources,Junior HR Specialist,1,Delhi,Bachelor's,2020-03-22,,Active,351000,4,78,35,4
+EMP1126,Fatima Sharma,Female,1990-08-24,36,Engineering,Software Engineer,2,Chennai,Bachelor's,2024-02-29,,Active,1004000,3,71,0,5
+EMP1127,Riya Khan,Female,1995-11-07,31,Operations,Junior Operations Analyst,1,Bengaluru,Bachelor's,2025-10-22,,Active,439000,3,82,27,4
+EMP1128,Fatima Singh,Female,2002-03-11,24,Engineering,Junior Software Engineer,1,Bengaluru,Doctorate,2026-02-01,,Active,557000,3,78,35,7
+EMP1129,Kavya Nair,Female,1988-06-03,38,Sales,Sales Executive,2,Hyderabad,Bachelor's,2015-05-26,,Active,846000,2,56,13,1
+EMP1130,Meera Joshi,Female,1976-08-25,50,Engineering,Senior Software Engineer,3,Chennai,Diploma,2026-01-31,,Active,1587000,2,55,30,8
+EMP1131,Joseph Iyer,Male,1987-07-25,39,Marketing,Marketing Specialist,2,Hyderabad,Bachelor's,2018-10-31,,Active,851000,5,91,27,2
+EMP1132,Fatima Bose,Female,1982-10-06,44,Engineering,Senior Software Engineer,3,Mumbai,Master's,2013-05-27,,Active,1583000,2,50,26,9
+EMP1133,Meera Bose,Female,1996-03-03,30,Marketing,Marketing Specialist,2,Pune,Bachelor's,2022-06-30,,Active,655000,3,61,12,5
+EMP1134,Imran Rao,Male,1984-07-17,42,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2017-12-14,,Active,1734000,3,66,33,5
+EMP1135,Sneha Menon,Female,1989-03-15,37,Sales,Senior Sales Executive,3,Chennai,Bachelor's,2014-05-08,,Active,1352000,2,64,33,5
+EMP1136,Joseph Joshi,Male,1981-03-18,45,Human Resources,Lead HR Specialist,4,Hyderabad,Bachelor's,2022-08-22,2025-03-25,Terminated,1590000,5,62,9,2
+EMP1137,Kavya Menon,Female,1997-07-27,29,Engineering,Software Engineer,2,Delhi,Master's,2025-06-22,,Active,965000,3,61,32,3
+EMP1138,Aarav Mehta,Male,1992-10-07,34,Customer Support,Support Associate,2,Hyderabad,Bachelor's,2024-11-29,2025-09-19,Terminated,540000,3,70,42,4
+EMP1139,Imran Sharma,Male,1988-07-31,38,Finance,Lead Financial Analyst,4,Pune,Bachelor's,2018-08-13,2024-05-22,Terminated,2395000,3,74,43,2
+EMP1140,Rahul Iyer,Male,1981-04-22,45,Finance,Head - Financial Analyst,5,Hyderabad,Bachelor's,2016-12-26,,Active,4161000,4,73,10,1
+EMP1141,Priya Rao,Female,1988-09-18,38,Engineering,Software Engineer,2,Pune,Bachelor's,2024-04-16,,Active,811000,3,61,13,7
+EMP1142,Priya Kaur,Female,1998-04-10,28,Engineering,Senior Software Engineer,3,Delhi,Master's,2021-05-18,,Active,1376000,4,54,42,9
+EMP1143,Riya Kaur,Female,1981-12-08,44,Sales,Sales Executive,2,Mumbai,Bachelor's,2025-07-12,,Active,873000,4,89,20,11
+EMP1144,Joseph Joshi,Male,1994-06-29,32,Operations,Senior Operations Analyst,3,Mumbai,Master's,2016-11-19,,Active,1009000,3,72,46,5
+EMP1145,Manish Kulkarni,Male,1995-06-05,31,Finance,Financial Analyst,2,Pune,Bachelor's,2022-02-10,,Active,726000,3,85,35,5
+EMP1146,Imran Kulkarni,Male,1986-03-07,40,Marketing,Lead Marketing Specialist,4,Pune,Diploma,2025-11-08,,Active,1759000,4,82,25,6
+EMP1147,Maria Nair,Female,1978-11-04,48,Engineering,Senior Software Engineer,3,Mumbai,Doctorate,2023-02-01,,Active,1487000,2,55,30,6
+EMP1148,Arjun Das,Male,1986-06-02,40,Sales,Lead Sales Executive,4,Delhi,Bachelor's,2016-04-05,,Active,1985000,3,86,38,4
+EMP1149,Isha Gupta,Female,1997-02-26,29,Operations,Junior Operations Analyst,1,Bengaluru,Master's,2022-11-10,2026-09-12,Terminated,366000,4,89,43,5
+EMP1150,Arjun Joshi,Male,1984-10-30,42,Engineering,Lead Software Engineer,4,Mumbai,Diploma,2016-09-27,,Active,2260000,5,69,30,2
+EMP1151,Meera Fernandes,Female,1997-01-15,29,Engineering,Junior Software Engineer,1,Hyderabad,Master's,2025-01-09,,Active,529000,4,93,17,10
+EMP1152,Aarav Sharma,Male,2004-04-14,22,Finance,Junior Financial Analyst,1,Mumbai,Bachelor's,2026-06-23,,Active,495000,3,66,13,6
+EMP1153,Neha Gupta,Female,1984-01-21,42,Customer Support,Head - Support Associate,5,Mumbai,Bachelor's,2025-11-28,,Active,2457000,4,85,39,4
+EMP1154,Nikhil Verma,Male,1999-03-03,27,Operations,Operations Analyst,2,Bengaluru,Bachelor's,2025-04-27,,Active,633000,3,64,27,8
+EMP1155,Diya Nair,Female,1999-02-28,27,Sales,Junior Sales Executive,1,Bengaluru,Bachelor's,2021-11-18,,Active,358000,3,73,15,4
+EMP1156,Karan Menon,Male,1994-08-11,32,Engineering,Junior Software Engineer,1,Delhi,Bachelor's,2023-03-10,,Active,533000,3,88,55,5
+EMP1157,Diya Reddy,Female,1991-10-24,35,Sales,Sales Executive,2,Chennai,Diploma,2022-07-03,,Active,819000,3,63,19,4
+EMP1158,Vivaan Khan,Male,1984-08-22,42,Engineering,Lead Software Engineer,4,Hyderabad,Bachelor's,2016-03-29,,Active,2460000,1,52,69,8
+EMP1159,Aditya Fernandes,Male,2004-11-09,22,Engineering,Junior Software Engineer,1,Delhi,Bachelor's,2026-01-20,,Active,591000,3,81,32,5
+EMP1160,Nikhil Patel,Male,2001-04-08,25,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2023-01-13,2025-12-08,Terminated,456000,3,80,26,9
+EMP1161,Joseph Iyer,Male,1990-09-22,36,Engineering,Junior Software Engineer,1,Mumbai,Master's,2025-10-07,,Active,498000,2,74,42,7
+EMP1162,Manish Joshi,Male,1982-04-25,44,Engineering,Senior Software Engineer,3,Pune,Bachelor's,2020-11-14,,Active,1417000,2,67,51,5
+EMP1163,Imran Rao,Male,2000-10-21,26,Sales,Senior Sales Executive,3,Bengaluru,Bachelor's,2023-12-29,,Active,1245000,2,58,32,4
+EMP1164,Maria Nair,Female,1990-04-28,36,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2023-04-03,,Active,1419000,3,64,60,7
+EMP1165,Aarav Mehta,Male,1987-02-16,39,Engineering,Software Engineer,2,Chennai,Bachelor's,2020-03-14,,Active,1190000,4,83,28,8
+EMP1166,Manish Singh,Male,1999-07-07,27,Engineering,Junior Software Engineer,1,Delhi,Bachelor's,2024-12-26,,Active,565000,3,50,17,2
+EMP1167,Kavya Bose,Female,1995-12-29,30,Sales,Sales Executive,2,Bengaluru,Bachelor's,2018-05-02,,Active,783000,5,91,38,3
+EMP1168,Siddharth Menon,Male,1994-04-01,32,Sales,Senior Sales Executive,3,Mumbai,Bachelor's,2018-06-30,,Active,1424000,3,80,21,6
+EMP1169,Manish Das,Male,1989-05-09,37,Engineering,Senior Software Engineer,3,Mumbai,Doctorate,2014-04-02,2015-03-25,Terminated,1301000,3,79,34,4
+EMP1170,Manish Menon,Male,1988-07-11,38,Finance,Financial Analyst,2,Delhi,Doctorate,2023-12-29,,Active,706000,2,67,44,4
+EMP1171,Siddharth Gupta,Male,1985-08-10,41,Finance,Head - Financial Analyst,5,Chennai,Bachelor's,2024-03-04,,Active,3332000,4,75,41,3
+EMP1172,Aditya Das,Male,1986-10-10,40,Engineering,Senior Software Engineer,3,Delhi,Bachelor's,2024-08-17,,Active,1472000,3,77,39,8
+EMP1173,Meera Khan,Female,2003-03-25,23,Engineering,Junior Software Engineer,1,Bengaluru,Master's,2025-08-07,,Active,491000,4,73,35,5
+EMP1174,Vivaan Kaur,Male,1987-08-17,39,Operations,Senior Operations Analyst,3,Delhi,Bachelor's,2017-02-21,,Active,1014000,3,75,39,6
+EMP1175,Fatima Mehta,Female,1989-10-26,37,Marketing,Marketing Specialist,2,Mumbai,Bachelor's,2017-09-02,,Active,746000,5,70,14,2
+EMP1176,Joseph Joshi,Male,1993-11-25,33,Engineering,Senior Software Engineer,3,Delhi,Bachelor's,2021-02-09,,Active,1635000,3,57,30,6
+EMP1177,Diya Gupta,Female,1995-12-24,30,Human Resources,Junior HR Specialist,1,Delhi,Diploma,2025-11-05,,Active,458000,4,80,16,7
+EMP1178,Aditya Sharma,Male,1994-01-21,32,Customer Support,Support Associate,2,Delhi,Diploma,2015-12-06,,Active,583000,2,60,39,4
+EMP1179,Neha Nair,Female,1992-04-29,34,Engineering,Software Engineer,2,Chennai,Bachelor's,2014-04-11,,Active,1033000,4,75,15,2
+EMP1180,Aditya Patel,Male,1998-08-02,28,Engineering,Software Engineer,2,Pune,Bachelor's,2023-03-02,,Active,647000,3,70,28,4
+EMP1181,Karan Das,Male,1993-02-08,33,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2024-05-20,,Active,632000,3,63,44,5
+EMP1182,Nikhil Sharma,Male,1988-01-23,38,Sales,Lead Sales Executive,4,Hyderabad,Bachelor's,2014-01-27,,Active,2127000,3,80,69,7
+EMP1183,Aarav Fernandes,Male,1985-01-05,41,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2017-02-14,,Active,1469000,5,88,43,5
+EMP1184,Nikhil Nair,Male,1998-12-07,27,Marketing,Junior Marketing Specialist,1,Delhi,Master's,2025-12-20,,Active,469000,2,82,41,5
+EMP1185,Rahul Fernandes,Male,1981-04-21,45,Customer Support,Lead Support Associate,4,Bengaluru,Bachelor's,2015-12-20,,Active,1177000,5,82,31,2
+EMP1186,Joseph Kulkarni,Male,1993-10-08,33,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2022-10-08,,Active,899000,4,69,40,3
+EMP1187,Ananya Verma,Female,1997-03-26,29,Operations,Operations Analyst,2,Hyderabad,Bachelor's,2024-01-08,,Active,560000,4,58,22,6
+EMP1188,Isha Fernandes,Female,1997-07-31,29,Customer Support,Support Associate,2,Mumbai,Master's,2021-03-25,,Active,557000,3,70,6,7
+EMP1189,Riya Bose,Female,1998-04-01,28,Finance,Junior Financial Analyst,1,Pune,Bachelor's,2020-02-19,,Active,592000,3,78,13,9
+EMP1190,Imran Chatterjee,Male,1995-04-01,31,Sales,Sales Executive,2,Bengaluru,Bachelor's,2025-09-07,2026-03-14,Terminated,816000,3,89,41,3
+EMP1191,Joseph Chatterjee,Male,1993-06-23,33,Customer Support,Support Associate,2,Bengaluru,Master's,2024-02-01,,Active,623000,3,79,13,8
+EMP1192,Sneha Nair,Female,1993-10-20,33,Customer Support,Junior Support Associate,1,Mumbai,Master's,2022-12-15,,Active,306000,3,58,21,5
+EMP1193,Vivaan Singh,Male,1991-05-03,35,Operations,Senior Operations Analyst,3,Pune,Bachelor's,2016-10-05,,Active,1089000,4,65,38,1
+EMP1194,Joseph Sharma,Male,1986-02-23,40,Customer Support,Lead Support Associate,4,Hyderabad,Bachelor's,2022-02-20,,Active,1219000,3,70,28,4
+EMP1195,Arjun Chatterjee,Male,1978-05-08,48,Finance,Lead Financial Analyst,4,Hyderabad,Bachelor's,2016-06-15,,Active,2213000,2,57,34,8
+EMP1196,Aditya Fernandes,Male,1992-04-21,34,Finance,Junior Financial Analyst,1,Bengaluru,Master's,2025-10-23,,Active,428000,3,77,33,5
+EMP1197,Karan Nair,Male,1994-01-20,32,Sales,Junior Sales Executive,1,Mumbai,Master's,2025-11-07,2026-10-21,Terminated,460000,4,81,16,2
+EMP1198,Sneha Rao,Female,1983-01-31,43,Sales,Sales Executive,2,Delhi,Bachelor's,2017-09-11,,Active,791000,3,66,62,3
+EMP1199,Priya Bose,Female,2000-08-07,26,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2023-10-28,,Active,896000,1,66,23,2
+EMP1200,Diya Kulkarni,Female,1992-12-10,33,Customer Support,Junior Support Associate,1,Delhi,Master's,2018-08-28,2019-05-26,Terminated,357000,3,69,56,14
+EMP1201,Siddharth Chatterjee,Male,1993-09-15,33,Human Resources,Senior HR Specialist,3,Mumbai,Master's,2016-01-10,,Active,1114000,3,79,41,4
+EMP1202,Vivaan Joshi,Male,1983-09-01,43,Engineering,Lead Software Engineer,4,Hyderabad,Bachelor's,2018-02-25,2019-12-21,Terminated,2318000,3,75,38,3
+EMP1203,Pooja Khan,Female,2001-06-16,25,Engineering,Junior Software Engineer,1,Chennai,Master's,2023-07-22,,Active,558000,4,63,37,5
+EMP1204,Joseph Patel,Male,1989-07-25,37,Operations,Lead Operations Analyst,4,Hyderabad,Bachelor's,2018-12-21,,Active,1719000,5,78,30,5
+EMP1205,Sneha Bose,Female,2002-03-24,24,Engineering,Junior Software Engineer,1,Hyderabad,Master's,2025-04-25,2025-08-31,Terminated,602000,2,64,49,4
+EMP1206,Priya Shah,Female,1986-12-30,39,Human Resources,Lead HR Specialist,4,Hyderabad,Bachelor's,2020-07-25,,Active,1413000,1,52,11,7
+EMP1207,Fatima Kaur,Female,1990-01-24,36,Operations,Operations Analyst,2,Delhi,Master's,2017-03-22,,Active,514000,3,66,41,4
+EMP1208,Ananya Sharma,Female,1990-03-12,36,Operations,Operations Analyst,2,Delhi,Master's,2020-04-23,,Active,572000,1,65,31,5
+EMP1209,Neha Singh,Female,1993-10-05,33,Customer Support,Support Associate,2,Pune,Bachelor's,2015-06-25,2024-10-28,Terminated,514000,4,58,19,4
+EMP1210,Karan Gupta,Male,1999-03-09,27,Marketing,Lead Marketing Specialist,4,Pune,Master's,2024-12-08,,Active,1753000,2,76,23,9
+EMP1211,Isha Verma,Female,1988-02-13,38,Marketing,Senior Marketing Specialist,3,Mumbai,Bachelor's,2019-07-01,,Active,1179000,3,76,30,4
+EMP1212,Joseph Iyer,Male,2004-08-18,22,Marketing,Marketing Specialist,2,Pune,Bachelor's,2026-03-18,,Active,683000,2,66,10,7
+EMP1213,Vivaan Gupta,Male,1979-09-24,47,Finance,Head - Financial Analyst,5,Pune,Bachelor's,2016-11-07,,Active,2905000,3,57,37,4
+EMP1214,Karan Das,Male,1991-01-08,35,Engineering,Junior Software Engineer,1,Delhi,Bachelor's,2025-12-29,2026-08-26,Terminated,456000,4,52,19,6
+EMP1215,Nikhil Fernandes,Male,1999-04-05,27,Sales,Junior Sales Executive,1,Mumbai,Master's,2026-03-13,,Active,602000,3,65,16,4
+EMP1216,Rahul Chatterjee,Male,1987-07-26,39,Engineering,Lead Software Engineer,4,Bengaluru,Master's,2020-06-13,,Active,1920000,3,62,19,11
+EMP1217,Riya Gupta,Female,1987-05-24,39,Sales,Sales Executive,2,Pune,Bachelor's,2021-02-18,,Active,744000,3,66,32,11
+EMP1218,Diya Kulkarni,Female,2003-01-03,23,Human Resources,Junior HR Specialist,1,Chennai,Bachelor's,2026-05-15,,Active,420000,3,67,41,1
+EMP1219,Arjun Fernandes,Male,1996-11-09,30,Sales,Senior Sales Executive,3,Bengaluru,Bachelor's,2025-05-16,,Active,1060000,3,67,24,2
+EMP1220,Isha Patel,Female,1996-08-11,30,Operations,Senior Operations Analyst,3,Pune,Master's,2025-05-31,,Active,982000,3,75,22,6
+EMP1221,Meera Rao,Female,1991-04-26,35,Sales,Senior Sales Executive,3,Chennai,Bachelor's,2019-11-01,,Active,1111000,3,76,30,8
+EMP1222,Ananya Iyer,Female,1993-08-08,33,Sales,Sales Executive,2,Pune,Bachelor's,2022-09-07,,Active,701000,4,73,33,2
+EMP1223,Siddharth Das,Male,1991-12-12,34,Human Resources,HR Specialist,2,Bengaluru,Master's,2023-07-18,,Active,767000,3,63,24,6
+EMP1224,Joseph Fernandes,Male,1986-11-28,40,Sales,Sales Executive,2,Pune,Bachelor's,2013-08-22,,Active,857000,5,89,33,4
+EMP1225,Neha Chatterjee,Female,1978-01-05,48,Customer Support,Senior Support Associate,3,Hyderabad,Master's,2024-10-06,2026-10-21,Terminated,885000,2,63,39,5
+EMP1226,Neha Nair,Female,1989-09-08,37,Finance,Senior Financial Analyst,3,Delhi,Bachelor's,2023-12-07,2025-07-28,Terminated,1416000,3,63,23,4
+EMP1227,Joseph Das,Male,1995-02-08,31,Engineering,Software Engineer,2,Delhi,Doctorate,2024-08-08,,Active,837000,3,84,34,2
+EMP1228,Manish Kaur,Male,1992-08-30,34,Operations,Operations Analyst,2,Pune,Bachelor's,2018-08-08,,Active,518000,3,66,49,4
+EMP1229,Riya Rao,Female,1995-05-14,31,Operations,Junior Operations Analyst,1,Delhi,Master's,2022-03-07,,Active,338000,3,69,38,8
+EMP1230,Sneha Gupta,Female,1989-08-21,37,Sales,Lead Sales Executive,4,Bengaluru,Bachelor's,2018-01-15,2024-04-10,Terminated,1818000,3,63,57,2
+EMP1231,Rohan Reddy,Male,1998-01-12,28,Engineering,Software Engineer,2,Pune,Bachelor's,2023-12-12,,Active,960000,3,91,49,1
+EMP1232,Manish Kulkarni,Male,1995-11-26,31,Marketing,Marketing Specialist,2,Mumbai,Bachelor's,2020-08-01,,Active,824000,4,80,53,4
+EMP1233,Siddharth Bose,Male,1992-11-29,34,Engineering,Software Engineer,2,Chennai,Diploma,2026-07-10,,Active,1066000,5,92,39,0
+EMP1234,Pooja Patel,Female,1990-01-12,36,Engineering,Software Engineer,2,Chennai,Master's,2024-11-10,2026-04-15,Terminated,897000,3,72,38,3
+EMP1235,Manish Kaur,Male,1993-05-29,33,Customer Support,Senior Support Associate,3,Chennai,Doctorate,2023-01-15,,Active,794000,4,84,24,2
+EMP1236,Nikhil Fernandes,Male,2000-04-07,26,Engineering,Software Engineer,2,Chennai,Diploma,2022-03-17,,Active,875000,4,71,20,4
+EMP1237,Rahul Mehta,Male,1997-10-18,29,Human Resources,HR Specialist,2,Hyderabad,Master's,2020-10-18,,Active,713000,4,72,24,1
+EMP1238,Joseph Singh,Male,1997-09-27,29,Engineering,Software Engineer,2,Delhi,Diploma,2022-06-10,,Active,677000,4,78,32,2
+EMP1239,Kavya Shah,Female,1990-04-13,36,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2024-01-29,,Active,805000,3,66,45,7
+EMP1240,Imran Khan,Male,2000-09-24,26,Sales,Junior Sales Executive,1,Delhi,Bachelor's,2026-01-04,,Active,421000,2,69,21,7
+EMP1241,Nikhil Iyer,Male,1995-07-26,31,Operations,Operations Analyst,2,Delhi,Doctorate,2023-07-15,,Active,716000,3,74,30,4
+EMP1242,Karan Shah,Male,2001-04-07,25,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2025-01-12,,Active,1524000,4,68,41,5
+EMP1243,Manish Bose,Male,1998-09-13,28,Sales,Sales Executive,2,Pune,Bachelor's,2020-11-25,,Active,709000,1,53,51,6
+EMP1244,Manish Chatterjee,Male,1997-06-18,29,Sales,Sales Executive,2,Pune,Master's,2021-12-01,,Active,862000,2,73,15,8
+EMP1245,Aarav Gupta,Male,1985-10-25,41,Human Resources,Lead HR Specialist,4,Delhi,Bachelor's,2021-04-28,2022-06-09,Terminated,1320000,5,80,20,1
+EMP1246,Meera Sharma,Female,1990-07-29,36,Human Resources,Junior HR Specialist,1,Delhi,Doctorate,2023-01-15,,Active,376000,4,72,25,3
+EMP1247,Fatima Kulkarni,Female,1991-03-23,35,Marketing,Marketing Specialist,2,Mumbai,Master's,2025-07-23,,Active,883000,3,79,24,12
+EMP1248,Karan Bose,Male,1989-01-22,37,Engineering,Junior Software Engineer,1,Delhi,Doctorate,2020-04-22,,Active,556000,3,65,14,5
+EMP1249,Nikhil Kaur,Male,1990-01-02,36,Human Resources,HR Specialist,2,Mumbai,Master's,2018-07-28,2021-01-08,Terminated,662000,3,67,11,5
+EMP1250,Isha Iyer,Female,1995-09-15,31,Sales,Sales Executive,2,Chennai,Bachelor's,2019-11-01,2024-06-14,Terminated,749000,3,74,21,6
+EMP1251,Fatima Singh,Female,2004-09-12,22,Operations,Junior Operations Analyst,1,Bengaluru,Bachelor's,2026-02-02,,Active,399000,2,83,51,6
+EMP1252,Vivaan Joshi,Male,1999-11-18,27,Sales,Junior Sales Executive,1,Chennai,Master's,2022-11-25,2023-02-18,Terminated,475000,2,64,52,8
+EMP1253,Neha Chatterjee,Female,1989-07-02,37,Operations,Operations Analyst,2,Chennai,Bachelor's,2020-10-25,,Active,603000,3,78,51,4
+EMP1254,Aditya Patel,Male,1984-06-24,42,Finance,Lead Financial Analyst,4,Bengaluru,Bachelor's,2025-10-20,,Active,1967000,3,72,19,3
+EMP1255,Meera Fernandes,Female,1997-07-08,29,Finance,Financial Analyst,2,Pune,Diploma,2019-07-30,,Active,784000,3,71,42,3
+EMP1256,Aarav Shah,Male,2002-03-30,24,Engineering,Software Engineer,2,Mumbai,Master's,2025-08-19,2026-10-03,Terminated,850000,3,64,50,6
+EMP1257,Aditya Bose,Male,1994-06-10,32,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2018-10-06,,Active,1452000,4,69,21,2
+EMP1258,Siddharth Fernandes,Male,1977-09-12,49,Sales,Head - Sales Executive,5,Delhi,Bachelor's,2018-01-27,,Active,3422000,4,77,35,3
+EMP1259,Karan Singh,Male,1985-10-12,41,Sales,Lead Sales Executive,4,Pune,Master's,2018-05-08,,Active,1856000,2,59,45,6
+EMP1260,Meera Fernandes,Female,1990-01-09,36,Engineering,Software Engineer,2,Chennai,Bachelor's,2018-07-24,,Active,817000,3,76,37,7
+EMP1261,Imran Reddy,Male,2002-07-05,24,Engineering,Junior Software Engineer,1,Delhi,Bachelor's,2026-09-16,,Active,561000,3,67,30,5
+EMP1262,Kavya Reddy,Female,1994-04-24,32,Customer Support,Support Associate,2,Chennai,Bachelor's,2026-07-02,,Active,453000,3,59,11,6
+EMP1263,Meera Joshi,Female,2000-02-25,26,Marketing,Junior Marketing Specialist,1,Hyderabad,Bachelor's,2025-03-13,,Active,380000,2,76,14,6
+EMP1264,Nikhil Reddy,Male,1999-12-11,26,Human Resources,HR Specialist,2,Chennai,Master's,2024-04-21,,Active,560000,4,62,32,2
+EMP1265,Maria Gupta,Female,1994-09-27,32,Engineering,Software Engineer,2,Pune,Master's,2016-11-24,,Active,855000,4,75,39,4
+EMP1266,Priya Iyer,Female,1994-01-23,32,Human Resources,HR Specialist,2,Pune,Master's,2019-12-07,,Active,663000,3,76,15,6
+EMP1267,Siddharth Menon,Male,1999-07-24,27,Finance,Senior Financial Analyst,3,Mumbai,Master's,2025-02-02,,Active,989000,5,70,46,1
+EMP1268,Nikhil Bose,Male,2003-07-31,23,Marketing,Junior Marketing Specialist,1,Hyderabad,Diploma,2026-09-25,,Active,417000,3,90,11,6
+EMP1269,Kavya Reddy,Female,1995-04-20,31,Sales,Junior Sales Executive,1,Bengaluru,Diploma,2024-10-15,,Active,390000,3,72,16,4
+EMP1270,Nikhil Joshi,Male,2000-08-28,26,Finance,Junior Financial Analyst,1,Pune,Master's,2023-01-17,,Active,463000,2,77,39,5
+EMP1271,Fatima Patel,Female,1996-04-10,30,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2023-06-19,,Active,865000,4,65,26,0
+EMP1272,Rahul Rao,Male,1996-08-11,30,Operations,Junior Operations Analyst,1,Chennai,Bachelor's,2021-04-27,,Active,367000,4,83,34,4
+EMP1273,Aarav Kaur,Male,1994-03-01,32,Customer Support,Junior Support Associate,1,Pune,Bachelor's,2021-06-16,2024-07-16,Terminated,343000,4,65,36,4
+EMP1274,Arjun Das,Male,1994-05-17,32,Sales,Sales Executive,2,Chennai,Bachelor's,2022-09-01,,Active,961000,3,71,6,4
+EMP1275,Aarav Joshi,Male,1992-12-10,33,Customer Support,Support Associate,2,Chennai,Bachelor's,2021-10-29,,Active,378000,3,66,25,5
+EMP1276,Diya Patel,Female,1997-07-30,29,Finance,Senior Financial Analyst,3,Mumbai,Bachelor's,2020-01-11,,Active,1250000,3,64,24,6
+EMP1277,Pooja Chatterjee,Female,1991-05-06,35,Sales,Sales Executive,2,Mumbai,Bachelor's,2026-03-04,,Active,644000,3,56,52,1
+EMP1278,Rahul Patel,Male,1991-08-16,35,Engineering,Lead Software Engineer,4,Chennai,Master's,2026-03-21,,Active,1664000,5,79,30,2
+EMP1279,Joseph Chatterjee,Male,1998-07-02,28,Engineering,Junior Software Engineer,1,Delhi,Bachelor's,2024-07-13,,Active,489000,3,74,10,5
+EMP1280,Aarav Chatterjee,Male,1996-12-27,29,Operations,Junior Operations Analyst,1,Hyderabad,Bachelor's,2019-10-09,,Active,386000,1,60,19,3
+EMP1281,Riya Khan,Female,1989-09-17,37,Customer Support,Support Associate,2,Delhi,Bachelor's,2016-08-24,2018-05-31,Terminated,527000,4,79,33,2
+EMP1282,Aarav Gupta,Male,1999-08-03,27,Engineering,Junior Software Engineer,1,Chennai,Master's,2021-04-30,2025-07-03,Terminated,572000,3,57,32,2
+EMP1283,Aarav Sharma,Male,1999-06-28,27,Engineering,Software Engineer,2,Delhi,Bachelor's,2026-02-24,,Active,860000,3,67,39,4
+EMP1284,Arjun Rao,Male,1994-09-22,32,Sales,Sales Executive,2,Hyderabad,Bachelor's,2016-03-20,,Active,705000,3,85,38,3
+EMP1285,Kavya Das,Female,1992-07-27,34,Operations,Lead Operations Analyst,4,Delhi,Master's,2021-04-29,,Active,1145000,3,65,45,11
+EMP1286,Joseph Iyer,Male,1989-10-06,37,Operations,Lead Operations Analyst,4,Pune,Bachelor's,2012-05-18,,Active,1485000,3,51,19,8
+EMP1287,Nikhil Chatterjee,Male,1993-05-24,33,Marketing,Senior Marketing Specialist,3,Mumbai,Bachelor's,2022-10-13,2024-04-26,Terminated,1228000,5,80,33,2
+EMP1288,Rohan Gupta,Male,1986-06-05,40,Customer Support,Support Associate,2,Hyderabad,Bachelor's,2025-06-20,,Active,469000,4,63,12,4
+EMP1289,Manish Bose,Male,1992-10-09,34,Operations,Senior Operations Analyst,3,Chennai,Bachelor's,2023-04-19,,Active,1096000,3,79,8,10
+EMP1290,Fatima Nair,Female,1991-11-20,35,Sales,Senior Sales Executive,3,Delhi,Master's,2025-09-06,2026-09-05,Terminated,1324000,4,86,34,2
+EMP1291,Manish Khan,Male,1990-03-11,36,Finance,Senior Financial Analyst,3,Chennai,Bachelor's,2016-01-20,,Active,1054000,4,77,38,4
+EMP1292,Meera Verma,Female,1990-02-21,36,Customer Support,Support Associate,2,Bengaluru,Bachelor's,2017-08-08,,Active,421000,3,71,26,4
+EMP1293,Rohan Sharma,Male,1992-03-28,34,Operations,Operations Analyst,2,Bengaluru,Bachelor's,2022-07-03,,Active,853000,4,76,50,1
+EMP1294,Manish Sharma,Male,1992-12-20,33,Customer Support,Senior Support Associate,3,Delhi,Bachelor's,2023-03-31,,Active,809000,3,84,41,4
+EMP1295,Siddharth Kaur,Male,1983-08-22,43,Operations,Senior Operations Analyst,3,Hyderabad,Diploma,2012-07-05,,Active,1240000,4,95,22,4
+EMP1296,Diya Gupta,Female,1995-06-24,31,Engineering,Senior Software Engineer,3,Pune,Bachelor's,2026-05-06,,Active,1461000,2,45,31,4
+EMP1297,Aarav Sharma,Male,1989-04-07,37,Engineering,Software Engineer,2,Chennai,Master's,2011-12-11,2013-05-05,Terminated,886000,3,65,34,6
+EMP1298,Karan Bose,Male,1992-05-15,34,Customer Support,Support Associate,2,Delhi,Bachelor's,2023-06-25,,Active,505000,3,67,44,4
+EMP1299,Arjun Nair,Male,1983-01-21,43,Engineering,Head - Software Engineer,5,Mumbai,Bachelor's,2019-08-05,2021-01-25,Terminated,3975000,3,76,37,7
+EMP1300,Aarav Das,Male,1988-06-29,38,Operations,Operations Analyst,2,Delhi,Bachelor's,2019-08-22,2022-05-18,Terminated,713000,5,94,12,3
+EMP1301,Fatima Reddy,Female,1998-04-29,28,Sales,Junior Sales Executive,1,Bengaluru,Master's,2024-10-21,,Active,592000,3,55,36,4
+EMP1302,Vivaan Chatterjee,Male,1995-03-30,31,Customer Support,Junior Support Associate,1,Hyderabad,Master's,2021-10-28,,Active,314000,3,83,34,8
+EMP1303,Rahul Iyer,Male,1994-04-01,32,Operations,Operations Analyst,2,Hyderabad,Bachelor's,2016-11-12,,Active,667000,5,89,28,3
+EMP1304,Neha Bose,Female,1990-04-27,36,Finance,Financial Analyst,2,Chennai,Bachelor's,2026-01-19,,Active,866000,3,89,24,4
+EMP1305,Aarav Chatterjee,Male,1988-09-10,38,Finance,Senior Financial Analyst,3,Delhi,Diploma,2025-07-18,,Active,1105000,3,63,33,4
+EMP1306,Diya Mehta,Female,2001-02-07,25,Operations,Operations Analyst,2,Pune,Bachelor's,2026-06-10,,Active,692000,3,76,22,4
+EMP1307,Riya Khan,Female,2001-05-02,25,Marketing,Junior Marketing Specialist,1,Pune,Bachelor's,2022-12-11,,Active,328000,4,81,17,5
+EMP1308,Nikhil Iyer,Male,1992-03-07,34,Operations,Operations Analyst,2,Chennai,Master's,2019-04-05,,Active,657000,1,65,25,7
+EMP1309,Pooja Joshi,Female,1998-02-27,28,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2022-03-17,,Active,535000,5,84,26,2
+EMP1310,Siddharth Rao,Male,1986-12-16,39,Operations,Head - Operations Analyst,5,Chennai,Master's,2025-04-06,,Active,2776000,2,74,37,9
+EMP1311,Manish Sharma,Male,1991-02-16,35,Sales,Senior Sales Executive,3,Mumbai,Master's,2014-10-19,,Active,1428000,4,83,27,4
+EMP1312,Fatima Kulkarni,Female,2002-11-24,24,Engineering,Software Engineer,2,Delhi,Bachelor's,2026-08-07,2026-09-26,Terminated,1133000,4,55,50,5
+EMP1313,Joseph Gupta,Male,1992-07-23,34,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2017-06-19,2021-02-17,Terminated,1189000,5,80,37,4
+EMP1314,Imran Mehta,Male,1989-04-07,37,Engineering,Senior Software Engineer,3,Pune,Master's,2019-01-19,,Active,1496000,4,73,24,4
+EMP1315,Rahul Patel,Male,1998-04-27,28,Engineering,Senior Software Engineer,3,Delhi,Bachelor's,2023-05-24,,Active,1296000,3,60,11,4
+EMP1316,Aditya Verma,Male,1982-01-16,44,Marketing,Senior Marketing Specialist,3,Chennai,Bachelor's,2022-04-30,,Active,1308000,4,81,32,6
+EMP1317,Nikhil Kulkarni,Male,1977-01-20,49,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2014-03-12,2025-03-10,Terminated,1585000,3,70,70,4
+EMP1318,Aditya Singh,Male,1989-05-05,37,Operations,Senior Operations Analyst,3,Bengaluru,Bachelor's,2023-07-23,,Active,824000,3,81,41,6
+EMP1319,Joseph Kaur,Male,1992-03-09,34,Engineering,Software Engineer,2,Chennai,Diploma,2015-12-10,2017-04-20,Terminated,935000,3,36,61,3
+EMP1320,Manish Gupta,Male,1981-08-26,45,Engineering,Senior Software Engineer,3,Pune,Bachelor's,2013-09-07,,Active,1496000,4,76,34,6
+EMP1321,Isha Nair,Female,1997-12-19,28,Operations,Operations Analyst,2,Bengaluru,Doctorate,2023-06-29,,Active,566000,4,79,59,6
+EMP1322,Riya Menon,Female,1994-06-14,32,Engineering,Senior Software Engineer,3,Delhi,Bachelor's,2023-11-22,2025-07-21,Terminated,1580000,3,66,35,4
+EMP1323,Diya Reddy,Female,2004-10-05,22,Engineering,Junior Software Engineer,1,Delhi,Master's,2026-06-29,,Active,553000,3,62,30,6
+EMP1324,Rohan Mehta,Male,1986-04-21,40,Marketing,Marketing Specialist,2,Delhi,Master's,2017-09-04,,Active,810000,3,76,15,9
+EMP1325,Diya Rao,Female,2001-10-10,25,Marketing,Junior Marketing Specialist,1,Delhi,Master's,2024-11-02,,Active,437000,4,75,17,1
+EMP1326,Maria Gupta,Female,1984-03-02,42,Operations,Senior Operations Analyst,3,Chennai,Master's,2019-11-15,,Active,1066000,2,85,43,4
+EMP1327,Manish Sharma,Male,1987-09-30,39,Customer Support,Lead Support Associate,4,Pune,Doctorate,2022-07-14,,Active,1245000,3,68,34,3
+EMP1328,Isha Kulkarni,Female,1977-02-23,49,Marketing,Lead Marketing Specialist,4,Bengaluru,Bachelor's,2022-11-06,2023-01-15,Terminated,1906000,2,62,29,5
+EMP1329,Isha Khan,Female,1997-01-15,29,Customer Support,Junior Support Associate,1,Delhi,Diploma,2026-07-14,,Active,275000,3,78,35,2
+EMP1330,Aarav Bose,Male,1987-01-29,39,Operations,Operations Analyst,2,Bengaluru,Doctorate,2021-08-01,,Active,513000,2,69,30,8
+EMP1331,Rohan Verma,Male,1993-04-26,33,Sales,Senior Sales Executive,3,Pune,Bachelor's,2020-08-24,,Active,1193000,5,93,32,1
+EMP1332,Aarav Gupta,Male,1997-09-02,29,Human Resources,HR Specialist,2,Bengaluru,Bachelor's,2024-04-05,,Active,637000,1,62,26,5
+EMP1333,Nikhil Fernandes,Male,1996-08-19,30,Engineering,Junior Software Engineer,1,Chennai,Master's,2024-05-28,,Active,577000,4,65,15,2
+EMP1334,Aditya Das,Male,1997-08-14,29,Sales,Junior Sales Executive,1,Mumbai,Bachelor's,2019-06-16,,Active,367000,3,69,39,8
+EMP1335,Sneha Sharma,Female,2001-01-14,25,Sales,Junior Sales Executive,1,Pune,Bachelor's,2025-04-07,,Active,383000,3,57,41,3
+EMP1336,Arjun Das,Male,1991-12-14,34,Sales,Senior Sales Executive,3,Delhi,Bachelor's,2020-11-07,,Active,1058000,3,68,45,2
+EMP1337,Meera Iyer,Female,1991-09-26,35,Operations,Operations Analyst,2,Hyderabad,Bachelor's,2014-04-08,2017-06-17,Terminated,543000,3,78,35,4
+EMP1338,Manish Bose,Male,1997-06-26,29,Sales,Lead Sales Executive,4,Delhi,Bachelor's,2019-03-18,,Active,2362000,3,63,35,1
+EMP1339,Aditya Kulkarni,Male,1992-08-30,34,Operations,Junior Operations Analyst,1,Mumbai,Bachelor's,2014-09-22,,Active,471000,3,73,34,5
+EMP1340,Aditya Sharma,Male,1987-09-19,39,Engineering,Senior Software Engineer,3,Pune,Bachelor's,2021-04-07,2026-01-05,Terminated,1613000,4,72,29,4
+EMP1341,Vivaan Nair,Male,1993-06-17,33,Operations,Operations Analyst,2,Chennai,Bachelor's,2021-04-22,,Active,627000,3,84,52,8
+EMP1342,Siddharth Sharma,Male,1997-08-01,29,Marketing,Marketing Specialist,2,Pune,Bachelor's,2021-02-03,2021-08-13,Terminated,629000,4,85,35,6
+EMP1343,Kavya Mehta,Female,1979-04-26,47,Sales,Lead Sales Executive,4,Bengaluru,Bachelor's,2017-11-22,,Active,1733000,4,75,1,4
+EMP1344,Fatima Chatterjee,Female,1984-09-02,42,Human Resources,Lead HR Specialist,4,Chennai,Master's,2025-05-16,,Active,1665000,3,65,30,6
+EMP1345,Aditya Nair,Male,1990-06-28,36,Sales,Senior Sales Executive,3,Delhi,Master's,2024-11-02,,Active,1183000,3,64,47,5
+EMP1346,Priya Kaur,Female,1982-05-15,44,Sales,Senior Sales Executive,3,Mumbai,Bachelor's,2021-05-03,,Active,1336000,3,63,30,6
+EMP1347,Pooja Bose,Female,1992-08-09,34,Marketing,Senior Marketing Specialist,3,Chennai,Bachelor's,2024-02-02,2024-05-24,Terminated,1074000,3,88,35,6
+EMP1348,Imran Sharma,Male,1994-04-21,32,Customer Support,Senior Support Associate,3,Mumbai,Bachelor's,2021-01-13,,Active,962000,4,74,30,4
+EMP1349,Pooja Kulkarni,Female,1985-10-20,41,Marketing,Marketing Specialist,2,Pune,Bachelor's,2023-02-14,,Active,737000,5,67,47,3
+EMP1350,Vivaan Fernandes,Male,1995-12-12,30,Marketing,Marketing Specialist,2,Chennai,Master's,2020-02-27,,Active,654000,4,73,19,8
+EMP1351,Neha Verma,Female,1996-09-11,30,Engineering,Junior Software Engineer,1,Delhi,Master's,2024-06-14,,Active,607000,3,56,29,2
+EMP1352,Nikhil Mehta,Male,1996-08-03,30,Customer Support,Support Associate,2,Mumbai,Bachelor's,2019-04-03,,Active,421000,4,79,16,3
+EMP1353,Rahul Nair,Male,2002-06-14,24,Customer Support,Junior Support Associate,1,Pune,Bachelor's,2024-03-26,,Active,286000,2,86,25,4
+EMP1354,Karan Chatterjee,Male,1984-08-25,42,Engineering,Software Engineer,2,Mumbai,Diploma,2026-05-12,,Active,1092000,2,71,57,9
+EMP1355,Imran Kulkarni,Male,1987-03-23,39,Marketing,Senior Marketing Specialist,3,Bengaluru,Bachelor's,2022-05-22,,Active,964000,4,79,32,3
+EMP1356,Kavya Khan,Female,1988-03-17,38,Customer Support,Support Associate,2,Bengaluru,Bachelor's,2018-03-22,,Active,458000,3,64,53,8
+EMP1357,Rahul Patel,Male,1995-05-24,31,Engineering,Head - Software Engineer,5,Pune,Doctorate,2023-07-09,,Active,3153000,4,87,29,2
+EMP1358,Imran Patel,Male,1992-02-08,34,Engineering,Software Engineer,2,Bengaluru,Master's,2017-05-11,2023-03-18,Terminated,890000,3,70,53,5
+EMP1359,Fatima Shah,Female,1994-11-25,32,Operations,Operations Analyst,2,Mumbai,Bachelor's,2022-02-12,2023-02-21,Terminated,617000,4,83,33,3
+EMP1360,Siddharth Bose,Male,1988-04-10,38,Human Resources,Senior HR Specialist,3,Bengaluru,Diploma,2026-05-26,,Active,1048000,3,68,24,10
+EMP1361,Arjun Verma,Male,2004-10-26,22,Customer Support,Junior Support Associate,1,Mumbai,Master's,2025-12-20,,Active,441000,4,83,34,3
+EMP1362,Pooja Nair,Female,2001-05-03,25,Customer Support,Junior Support Associate,1,Mumbai,Master's,2024-03-21,,Active,323000,3,81,41,5
+EMP1363,Pooja Verma,Female,1999-07-27,27,Sales,Junior Sales Executive,1,Bengaluru,Bachelor's,2023-06-01,,Active,392000,4,73,28,2
+EMP1364,Pooja Bose,Female,1994-11-17,32,Operations,Operations Analyst,2,Delhi,Bachelor's,2019-12-19,,Active,628000,4,68,33,2
+EMP1365,Sneha Singh,Female,1998-06-22,28,Engineering,Senior Software Engineer,3,Bengaluru,Doctorate,2022-03-16,,Active,1377000,4,63,24,3
+EMP1366,Isha Sharma,Female,2004-07-21,22,Engineering,Junior Software Engineer,1,Delhi,Master's,2026-03-29,,Active,517000,3,78,35,4
+EMP1367,Arjun Singh,Male,1988-08-25,38,Finance,Lead Financial Analyst,4,Pune,Bachelor's,2016-12-20,,Active,2155000,4,77,41,5
+EMP1368,Nikhil Bose,Male,1993-05-06,33,Human Resources,HR Specialist,2,Pune,Master's,2019-06-15,2023-10-17,Terminated,592000,3,84,37,6
+EMP1369,Vivaan Chatterjee,Male,1996-01-31,30,Sales,Senior Sales Executive,3,Pune,Master's,2023-05-26,,Active,1166000,4,69,19,2
+EMP1370,Joseph Singh,Male,2004-07-01,22,Finance,Junior Financial Analyst,1,Bengaluru,Bachelor's,2026-09-24,,Active,450000,5,78,45,4
+EMP1371,Riya Fernandes,Female,1996-08-28,30,Customer Support,Support Associate,2,Hyderabad,Master's,2026-04-04,,Active,667000,5,74,30,4
+EMP1372,Rohan Nair,Male,1994-12-10,31,Human Resources,HR Specialist,2,Bengaluru,Bachelor's,2026-07-04,,Active,712000,3,58,39,3
+EMP1373,Karan Kaur,Male,1997-07-17,29,Finance,Financial Analyst,2,Chennai,Bachelor's,2022-04-23,,Active,867000,3,85,46,9
+EMP1374,Imran Bose,Male,2004-11-21,22,Sales,Junior Sales Executive,1,Hyderabad,Bachelor's,2026-07-26,2026-09-08,Terminated,445000,5,77,16,7
+EMP1375,Priya Iyer,Female,1986-12-25,39,Human Resources,Senior HR Specialist,3,Pune,Bachelor's,2026-01-23,,Active,1062000,3,62,39,7
+EMP1376,Arjun Kaur,Male,1991-01-18,35,Finance,Senior Financial Analyst,3,Hyderabad,Bachelor's,2018-12-17,2025-12-03,Terminated,1265000,4,72,18,7
+EMP1377,Manish Das,Male,1999-10-12,27,Sales,Sales Executive,2,Delhi,Diploma,2024-08-16,,Active,688000,3,71,55,6
+EMP1378,Siddharth Shah,Male,2000-07-11,26,Operations,Junior Operations Analyst,1,Pune,Bachelor's,2026-09-26,,Active,385000,5,69,35,0
+EMP1379,Fatima Fernandes,Female,1997-03-01,29,Engineering,Junior Software Engineer,1,Hyderabad,Master's,2019-08-26,,Active,426000,4,49,27,5
+EMP1380,Manish Chatterjee,Male,1996-07-13,30,Engineering,Software Engineer,2,Hyderabad,Diploma,2018-08-23,2026-09-20,Terminated,971000,4,72,0,3
+EMP1381,Nikhil Reddy,Male,1994-07-16,32,Marketing,Marketing Specialist,2,Mumbai,Bachelor's,2019-07-20,,Active,755000,1,60,16,9
+EMP1382,Aarav Gupta,Male,1993-12-13,32,Sales,Sales Executive,2,Bengaluru,Master's,2016-02-22,,Active,730000,3,78,27,1
+EMP1383,Manish Sharma,Male,1998-07-16,28,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2025-11-22,,Active,488000,5,81,18,3
+EMP1384,Isha Fernandes,Female,1994-07-12,32,Customer Support,Senior Support Associate,3,Mumbai,Bachelor's,2018-02-22,,Active,912000,4,96,12,6
+EMP1385,Joseph Bose,Male,1994-08-25,32,Engineering,Software Engineer,2,Chennai,Bachelor's,2017-10-11,2023-01-14,Terminated,913000,3,72,49,8
+EMP1386,Arjun Kulkarni,Male,1976-05-10,50,Engineering,Lead Software Engineer,4,Chennai,Bachelor's,2023-07-11,,Active,2482000,3,68,32,4
+EMP1387,Pooja Fernandes,Female,1995-08-02,31,Human Resources,Junior HR Specialist,1,Bengaluru,Master's,2019-09-29,,Active,481000,2,53,29,10
+EMP1388,Karan Singh,Male,1986-07-31,40,Finance,Senior Financial Analyst,3,Bengaluru,Bachelor's,2025-11-07,,Active,1370000,3,81,28,1
+EMP1389,Meera Shah,Female,1986-05-03,40,Engineering,Head - Software Engineer,5,Mumbai,Bachelor's,2021-12-06,,Active,3760000,3,55,25,7
+EMP1390,Siddharth Rao,Non-binary,1993-11-06,33,Customer Support,Senior Support Associate,3,Hyderabad,Bachelor's,2025-09-06,,Active,814000,1,65,30,9
+EMP1391,Nikhil Nair,Male,1987-10-06,39,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2018-12-26,2023-01-29,Terminated,667000,2,70,56,8
+EMP1392,Imran Joshi,Male,1987-11-21,39,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2019-11-07,,Active,1448000,4,87,5,2
+EMP1393,Imran Joshi,Male,1984-04-28,42,Customer Support,Senior Support Associate,3,Hyderabad,Diploma,2015-07-22,,Active,929000,3,70,19,3
+EMP1394,Diya Fernandes,Female,1990-11-01,36,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2020-12-07,,Active,1416000,3,74,36,4
+EMP1395,Nikhil Bose,Male,1990-10-31,36,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2018-10-17,,Active,1182000,4,79,31,3
+EMP1396,Kavya Patel,Female,1997-09-08,29,Operations,Junior Operations Analyst,1,Hyderabad,Master's,2023-09-21,,Active,402000,3,56,42,1
+EMP1397,Rohan Bose,Male,1977-09-29,49,Sales,Lead Sales Executive,4,Delhi,Bachelor's,2018-09-14,,Active,1931000,3,88,42,7
+EMP1398,Arjun Gupta,Male,1994-03-14,32,Customer Support,Junior Support Associate,1,Bengaluru,Bachelor's,2020-12-08,,Active,379000,3,84,37,5
+EMP1399,Neha Menon,Female,1982-11-17,44,Operations,Lead Operations Analyst,4,Chennai,Bachelor's,2020-07-06,2021-10-04,Terminated,1438000,3,63,47,2
+EMP1400,Rohan Kaur,Male,1990-01-01,36,Customer Support,Support Associate,2,Bengaluru,Master's,2018-09-09,,Active,483000,5,80,28,2
+EMP1401,Rohan Joshi,Non-binary,1996-12-21,29,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2019-09-20,,Active,1543000,3,68,23,3
+EMP1402,Diya Mehta,Female,1984-05-21,42,Engineering,Senior Software Engineer,3,Mumbai,Master's,2015-12-21,,Active,1795000,4,72,45,4
+EMP1403,Priya Gupta,Female,1992-12-06,33,Customer Support,Junior Support Associate,1,Chennai,Bachelor's,2015-10-06,,Active,385000,4,68,49,5
+EMP1404,Isha Fernandes,Female,1986-11-27,40,Finance,Senior Financial Analyst,3,Chennai,Bachelor's,2018-10-18,,Active,1115000,3,64,58,4
+EMP1405,Joseph Kulkarni,Male,2004-11-27,22,Customer Support,Junior Support Associate,1,Delhi,Bachelor's,2026-08-08,,Active,308000,3,74,22,7
+EMP1406,Rahul Joshi,Non-binary,1994-07-26,32,Operations,Operations Analyst,2,Bengaluru,Master's,2021-09-03,2022-08-01,Terminated,575000,5,96,32,1
+EMP1407,Neha Khan,Female,1990-10-23,36,Marketing,Senior Marketing Specialist,3,Chennai,Bachelor's,2021-04-24,,Active,1336000,4,89,40,3
+EMP1408,Rohan Reddy,Male,1980-04-21,46,Customer Support,Senior Support Associate,3,Mumbai,Bachelor's,2026-06-17,2026-09-28,Terminated,910000,3,68,33,2
+EMP1409,Aditya Reddy,Male,1994-03-12,32,Sales,Junior Sales Executive,1,Delhi,Bachelor's,2016-05-04,,Active,431000,4,62,40,2
+EMP1410,Riya Rao,Female,1996-12-25,29,Engineering,Junior Software Engineer,1,Chennai,Bachelor's,2022-04-19,,Active,458000,3,61,30,4
+EMP1411,Priya Verma,Female,1997-10-14,29,Customer Support,Junior Support Associate,1,Mumbai,Diploma,2019-08-28,,Active,272000,4,74,23,0
+EMP1412,Vivaan Sharma,Male,2004-07-24,22,Sales,Sales Executive,2,Bengaluru,Doctorate,2026-04-10,,Active,628000,3,61,66,12
+EMP1413,Ananya Fernandes,Female,1980-10-11,46,Customer Support,Head - Support Associate,5,Bengaluru,Bachelor's,2025-10-14,,Active,2196000,4,85,23,5
+EMP1414,Maria Singh,Female,1988-04-04,38,Engineering,Software Engineer,2,Hyderabad,Master's,2024-04-06,,Active,923000,2,77,46,1
+EMP1415,Riya Khan,Female,2001-10-30,25,Customer Support,Support Associate,2,Bengaluru,Diploma,2026-08-19,,Active,515000,3,80,22,3
+EMP1416,Aditya Chatterjee,Male,1986-08-31,40,Engineering,Senior Software Engineer,3,Chennai,Master's,2012-01-06,2023-08-07,Terminated,1472000,3,46,25,7
+EMP1417,Fatima Das,Female,2000-04-09,26,Marketing,Marketing Specialist,2,Delhi,Master's,2025-10-03,,Active,732000,5,75,11,3
+EMP1418,Isha Gupta,Female,1997-07-12,29,Sales,Sales Executive,2,Mumbai,Bachelor's,2024-10-24,,Active,764000,3,80,30,5
+EMP1419,Aditya Nair,Male,1992-05-07,34,Sales,Senior Sales Executive,3,Pune,Master's,2023-05-20,,Active,1110000,2,50,51,4
+EMP1420,Aarav Kulkarni,Male,1991-02-23,35,Engineering,Senior Software Engineer,3,Hyderabad,Master's,2017-09-11,,Active,1524000,3,73,40,9
+EMP1421,Imran Kaur,Male,1996-07-11,30,Operations,Operations Analyst,2,Bengaluru,Bachelor's,2021-07-19,,Active,688000,5,74,37,2
+EMP1422,Manish Verma,Male,1990-08-28,36,Engineering,Senior Software Engineer,3,Pune,Bachelor's,2012-04-03,,Active,1281000,2,53,56,6
+EMP1423,Rahul Rao,Male,1984-12-23,41,Customer Support,Senior Support Associate,3,Mumbai,Bachelor's,2016-08-25,,Active,823000,4,63,54,3
+EMP1424,Arjun Menon,Male,1997-10-23,29,Operations,Operations Analyst,2,Chennai,Bachelor's,2025-01-02,,Active,663000,4,67,32,7
+EMP1425,Isha Das,Female,1985-11-19,41,Sales,Sales Executive,2,Mumbai,Master's,2017-09-24,,Active,679000,2,70,47,7
+EMP1426,Aarav Fernandes,Male,1999-11-30,27,Engineering,Software Engineer,2,Mumbai,Master's,2025-02-19,,Active,843000,3,81,30,6
+EMP1427,Riya Khan,Female,1977-05-18,49,Engineering,Software Engineer,2,Chennai,Diploma,2015-08-23,2020-11-30,Terminated,887000,3,51,23,6
+EMP1428,Meera Singh,Female,1985-11-18,41,Sales,Senior Sales Executive,3,Hyderabad,Bachelor's,2017-01-09,,Active,1168000,3,46,28,5
+EMP1429,Maria Kulkarni,Female,1982-07-12,44,Sales,Senior Sales Executive,3,Bengaluru,Bachelor's,2016-12-04,,Active,1026000,3,72,39,8
+EMP1430,Aditya Nair,Male,1986-05-31,40,Operations,Operations Analyst,2,Pune,Bachelor's,2025-07-28,,Active,682000,3,50,37,4
+EMP1431,Imran Reddy,Male,1997-06-01,29,Finance,Junior Financial Analyst,1,Delhi,Bachelor's,2022-01-27,,Active,375000,5,81,21,4
+EMP1432,Riya Khan,Female,1998-01-09,28,Customer Support,Junior Support Associate,1,Hyderabad,Master's,2024-10-29,,Active,428000,3,59,31,2
+EMP1433,Vivaan Rao,Male,1991-06-01,35,Operations,Lead Operations Analyst,4,Delhi,Doctorate,2013-07-02,,Active,1584000,3,66,46,7
+EMP1434,Isha Chatterjee,Female,2004-01-02,22,Sales,Junior Sales Executive,1,Mumbai,Diploma,2026-08-02,,Active,476000,3,61,20,7
+EMP1435,Arjun Menon,Male,1982-08-16,44,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2021-11-04,,Active,1858000,3,73,39,6
+EMP1436,Vivaan Das,Male,1997-07-05,29,Operations,Operations Analyst,2,Chennai,Bachelor's,2019-05-22,,Active,688000,3,82,57,11
+EMP1437,Aarav Gupta,Male,1993-09-25,33,Customer Support,Senior Support Associate,3,Delhi,Bachelor's,2020-04-25,,Active,915000,5,76,38,3
+EMP1438,Joseph Bose,Male,2003-07-06,23,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2025-08-02,,Active,510000,3,66,25,3
+EMP1439,Pooja Joshi,Female,1984-11-26,42,Engineering,Head - Software Engineer,5,Mumbai,Bachelor's,2014-01-06,2024-10-11,Terminated,3354000,3,45,39,2
+EMP1440,Siddharth Menon,Male,1993-04-10,33,Finance,Senior Financial Analyst,3,Mumbai,Bachelor's,2023-09-04,,Active,1208000,4,59,32,5
+EMP1441,Priya Kulkarni,Female,1993-05-05,33,Human Resources,Senior HR Specialist,3,Mumbai,Bachelor's,2015-10-10,,Active,1181000,4,77,30,3
+EMP1442,Nikhil Kaur,Male,1981-01-02,45,Sales,Senior Sales Executive,3,Mumbai,Bachelor's,2022-12-17,,Active,1172000,4,53,14,3
+EMP1443,Isha Das,Female,1998-05-27,28,Sales,Sales Executive,2,Chennai,Bachelor's,2024-08-27,,Active,738000,4,92,25,4
+EMP1444,Rahul Shah,Male,1993-02-01,33,Finance,Financial Analyst,2,Bengaluru,Bachelor's,2023-09-27,,Active,818000,3,56,25,7
+EMP1445,Joseph Chatterjee,Male,1996-12-31,29,Sales,Junior Sales Executive,1,Delhi,Bachelor's,2025-07-24,,Active,367000,3,71,17,5
+EMP1446,Vivaan Menon,Male,1990-02-19,36,Operations,Operations Analyst,2,Mumbai,Bachelor's,2014-09-18,,Active,679000,4,78,38,4
+EMP1447,Rahul Sharma,Male,2000-08-26,26,Customer Support,Junior Support Associate,1,Chennai,Doctorate,2025-03-12,,Active,280000,3,81,44,2
+EMP1448,Rahul Joshi,Male,1993-02-14,33,Engineering,Software Engineer,2,Hyderabad,Master's,2018-02-10,,Active,803000,4,88,39,8
+EMP1449,Kavya Joshi,Female,1986-09-02,40,Engineering,Head - Software Engineer,5,Chennai,Bachelor's,2013-06-22,,Active,4448000,3,58,30,3
+EMP1450,Riya Sharma,Female,1973-10-22,53,Customer Support,Support Associate,2,Mumbai,Diploma,2019-12-11,2023-02-20,Terminated,650000,3,82,30,4
+EMP1451,Joseph Nair,Male,1998-02-06,28,Human Resources,HR Specialist,2,Hyderabad,Master's,2020-08-21,,Active,591000,1,46,41,5
+EMP1452,Karan Fernandes,Male,1989-05-17,37,Human Resources,HR Specialist,2,Hyderabad,Bachelor's,2015-04-26,,Active,730000,4,65,40,4
+EMP1453,Ananya Mehta,Female,1990-08-13,36,Sales,Senior Sales Executive,3,Chennai,Master's,2017-06-15,2019-04-18,Terminated,1369000,2,68,20,4
+EMP1454,Pooja Patel,Female,1999-07-18,27,Customer Support,Support Associate,2,Mumbai,Bachelor's,2023-07-10,,Active,483000,2,58,28,8
+EMP1455,Maria Verma,Female,1998-10-19,28,Sales,Junior Sales Executive,1,Pune,Bachelor's,2025-11-01,,Active,552000,3,76,25,10
+EMP1456,Priya Reddy,Female,1989-03-29,37,Engineering,Senior Software Engineer,3,Mumbai,Master's,2016-08-27,,Active,1512000,3,59,19,5
+EMP1457,Joseph Singh,Male,1987-10-31,39,Marketing,Senior Marketing Specialist,3,Chennai,Bachelor's,2018-05-18,,Active,1151000,1,58,28,8
+EMP1458,Joseph Patel,Male,1995-05-02,31,Sales,Senior Sales Executive,3,Chennai,Master's,2025-11-09,2026-03-14,Terminated,1223000,3,76,23,8
+EMP1459,Neha Mehta,Female,1986-02-18,40,Sales,Senior Sales Executive,3,Bengaluru,Master's,2026-05-16,,Active,1156000,3,77,37,7
+EMP1460,Priya Sharma,Female,1994-08-22,32,Customer Support,Support Associate,2,Hyderabad,Diploma,2017-01-13,,Active,508000,2,60,27,8
+EMP1461,Ananya Gupta,Female,1981-11-27,45,Marketing,Head - Marketing Specialist,5,Delhi,Bachelor's,2018-06-01,,Active,3239000,3,77,30,6
+EMP1462,Vivaan Reddy,Male,1991-04-23,35,Engineering,Lead Software Engineer,4,Bengaluru,Diploma,2017-12-25,2020-02-08,Terminated,1892000,5,95,46,6
+EMP1463,Vivaan Menon,Male,1988-09-26,38,Operations,Senior Operations Analyst,3,Chennai,Bachelor's,2014-11-07,,Active,785000,4,93,57,8
+EMP1464,Karan Das,Male,1983-04-01,43,Sales,Lead Sales Executive,4,Bengaluru,Bachelor's,2026-06-01,,Active,1906000,4,94,8,4
+EMP1465,Ananya Khan,Female,1983-07-24,43,Engineering,Lead Software Engineer,4,Delhi,Bachelor's,2023-06-22,,Active,2177000,4,68,38,5
+EMP1466,Diya Shah,Female,1994-03-22,32,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2019-10-16,2024-03-28,Terminated,484000,4,82,28,3
+EMP1467,Joseph Bose,Male,1984-02-06,42,Sales,Lead Sales Executive,4,Delhi,Bachelor's,2013-12-06,,Active,1918000,3,72,24,1
+EMP1468,Arjun Mehta,Male,2003-10-24,23,Customer Support,Junior Support Associate,1,Delhi,Bachelor's,2026-05-17,,Active,343000,4,83,49,2
+EMP1469,Siddharth Menon,Non-binary,1999-02-01,27,Engineering,Software Engineer,2,Chennai,Bachelor's,2024-04-08,,Active,844000,3,71,16,4
+EMP1470,Siddharth Shah,Male,1987-11-04,39,Engineering,Senior Software Engineer,3,Hyderabad,Master's,2023-05-13,,Active,1840000,4,62,32,2
+EMP1471,Manish Singh,Male,1987-09-23,39,Operations,Operations Analyst,2,Delhi,Bachelor's,2026-08-01,2026-09-09,Terminated,692000,3,66,29,4
+EMP1472,Manish Khan,Male,2004-04-23,22,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2026-02-24,2026-06-30,Terminated,517000,4,72,25,8
+EMP1473,Manish Kaur,Male,1999-05-03,27,Sales,Junior Sales Executive,1,Pune,Master's,2024-07-18,,Active,461000,4,76,25,5
+EMP1474,Rohan Rao,Male,1986-08-02,40,Operations,Operations Analyst,2,Mumbai,Bachelor's,2020-01-01,,Active,657000,4,72,43,2
+EMP1475,Joseph Gupta,Male,1996-10-22,30,Human Resources,HR Specialist,2,Mumbai,Bachelor's,2019-09-15,,Active,678000,3,60,23,6
+EMP1476,Priya Kulkarni,Female,1980-12-17,45,Engineering,Senior Software Engineer,3,Chennai,Master's,2023-04-07,,Active,1547000,3,63,40,5
+EMP1477,Kavya Menon,Female,1995-07-13,31,Engineering,Junior Software Engineer,1,Chennai,Master's,2019-01-24,,Active,473000,1,78,16,16
+EMP1478,Maria Iyer,Female,2003-01-19,23,Marketing,Junior Marketing Specialist,1,Hyderabad,Bachelor's,2025-03-11,2025-11-29,Terminated,439000,4,77,40,7
+EMP1479,Aditya Patel,Male,1996-03-26,30,Engineering,Software Engineer,2,Mumbai,Bachelor's,2021-06-01,,Active,915000,5,69,13,1
+EMP1480,Aarav Joshi,Male,1993-06-04,33,Engineering,Software Engineer,2,Delhi,Bachelor's,2019-01-31,,Active,904000,4,83,33,3
+EMP1481,Priya Verma,Female,1999-11-23,27,Marketing,Junior Marketing Specialist,1,Pune,Master's,2025-03-15,,Active,562000,1,62,16,4
+EMP1482,Fatima Mehta,Female,1985-08-01,41,Customer Support,Senior Support Associate,3,Pune,Bachelor's,2012-09-13,,Active,841000,3,82,25,6
+EMP1483,Neha Kulkarni,Female,2001-09-07,25,Operations,Junior Operations Analyst,1,Delhi,Bachelor's,2024-02-20,,Active,503000,4,79,28,4
+EMP1484,Maria Verma,Female,1986-08-13,40,Sales,Lead Sales Executive,4,Chennai,Bachelor's,2025-09-23,,Active,2030000,4,79,32,6
+EMP1485,Siddharth Menon,Male,1998-03-15,28,Finance,Junior Financial Analyst,1,Hyderabad,Bachelor's,2024-11-22,,Active,453000,3,63,49,3
+EMP1486,Kavya Bose,Female,1997-03-16,29,Engineering,Junior Software Engineer,1,Chennai,Bachelor's,2021-02-19,,Active,439000,3,76,18,3
+EMP1487,Maria Joshi,Female,1995-02-07,31,Engineering,Software Engineer,2,Hyderabad,Master's,2018-08-31,,Active,1080000,3,80,36,1
+EMP1488,Ananya Reddy,Female,1991-04-09,35,Engineering,Software Engineer,2,Mumbai,Master's,2026-04-22,,Active,823000,4,72,36,9
+EMP1489,Rohan Das,Male,1990-12-16,35,Engineering,Software Engineer,2,Chennai,Bachelor's,2020-05-14,,Active,727000,3,77,12,4
+EMP1490,Pooja Reddy,Female,2001-04-06,25,Engineering,Software Engineer,2,Chennai,Master's,2025-03-30,2025-12-09,Terminated,884000,5,56,37,5
+EMP1491,Siddharth Khan,Male,1989-03-18,37,Finance,Financial Analyst,2,Bengaluru,Master's,2016-09-25,,Active,785000,3,84,43,2
+EMP1492,Ananya Kaur,Female,1995-04-02,31,Sales,Junior Sales Executive,1,Pune,Bachelor's,2018-01-26,2018-05-14,Terminated,446000,3,60,51,7
+EMP1493,Aditya Khan,Male,1987-07-02,39,Human Resources,Senior HR Specialist,3,Chennai,Bachelor's,2021-09-13,,Active,899000,4,61,39,8
+EMP1494,Aarav Fernandes,Male,1986-07-26,40,Operations,Lead Operations Analyst,4,Bengaluru,Bachelor's,2017-09-14,,Active,1677000,4,63,40,3
+EMP1495,Aarav Verma,Male,2002-07-02,24,Customer Support,Junior Support Associate,1,Delhi,Bachelor's,2025-03-16,,Active,274000,3,45,31,5
+EMP1496,Joseph Bose,Male,1987-11-28,39,Sales,Sales Executive,2,Delhi,Bachelor's,2016-09-09,,Active,849000,3,68,17,1
+EMP1497,Karan Bose,Male,1972-10-17,54,Customer Support,Head - Support Associate,5,Bengaluru,Bachelor's,2026-01-28,,Active,1909000,1,59,18,9
+EMP1498,Arjun Shah,Male,2001-03-09,25,Marketing,Junior Marketing Specialist,1,Bengaluru,Master's,2024-11-02,,Active,428000,5,89,12,3
+EMP1499,Joseph Gupta,Male,2003-11-21,23,Engineering,Junior Software Engineer,1,Chennai,Bachelor's,2025-02-10,,Active,651000,4,65,28,5
+EMP1500,Diya Joshi,Female,1993-02-28,33,Operations,Operations Analyst,2,Hyderabad,Bachelor's,2025-05-19,,Active,692000,3,70,61,6
+EMP1501,Aditya Bose,Male,1982-12-21,43,Human Resources,Senior HR Specialist,3,Delhi,Doctorate,2023-11-13,,Active,1136000,5,73,16,3
+EMP1502,Ananya Sharma,Female,1989-03-14,37,Customer Support,Lead Support Associate,4,Pune,Diploma,2015-07-13,,Active,1485000,4,84,50,4
+EMP1503,Ananya Verma,Female,1996-01-27,30,Customer Support,Support Associate,2,Bengaluru,Bachelor's,2025-02-18,,Active,507000,4,94,27,3
+EMP1504,Joseph Bose,Male,1993-02-22,33,Engineering,Software Engineer,2,Pune,Bachelor's,2021-03-31,,Active,895000,5,95,37,4
+EMP1505,Siddharth Chatterjee,Male,1994-09-10,32,Operations,Operations Analyst,2,Bengaluru,Diploma,2023-03-05,,Active,544000,3,38,31,7
+EMP1506,Maria Khan,Female,1985-03-18,41,Engineering,Senior Software Engineer,3,Pune,Master's,2017-05-29,,Active,1422000,3,60,10,5
+EMP1507,Pooja Mehta,Female,1993-11-22,33,Engineering,Software Engineer,2,Pune,Master's,2020-01-25,,Active,922000,3,71,52,6
+EMP1508,Imran Rao,Male,1994-12-17,31,Engineering,Software Engineer,2,Delhi,Bachelor's,2021-12-03,,Active,926000,3,69,46,9
+EMP1509,Priya Rao,Female,1996-02-10,30,Marketing,Marketing Specialist,2,Hyderabad,Bachelor's,2024-01-28,,Active,867000,2,87,19,5
+EMP1510,Neha Reddy,Female,2003-12-24,22,Marketing,Junior Marketing Specialist,1,Delhi,Bachelor's,2026-02-05,2026-05-11,Terminated,360000,4,88,34,4
+EMP1511,Siddharth Kaur,Male,1992-07-11,34,Marketing,Lead Marketing Specialist,4,Mumbai,Bachelor's,2022-12-02,,Active,1910000,3,70,42,4
+EMP1512,Ananya Nair,Female,1982-09-02,44,Finance,Head - Financial Analyst,5,Mumbai,Bachelor's,2021-08-21,,Active,3140000,2,71,40,2
+EMP1513,Maria Chatterjee,Female,1997-03-16,29,Engineering,Software Engineer,2,Hyderabad,Doctorate,2022-06-19,,Active,894000,3,59,32,8
+EMP1514,Maria Das,Female,2004-07-25,22,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2026-02-09,,Active,592000,4,75,24,2
+EMP1515,Meera Shah,Female,1994-11-24,32,Finance,Financial Analyst,2,Mumbai,Bachelor's,2018-01-03,,Active,730000,5,80,30,1
+EMP1516,Sneha Singh,Female,1998-08-13,28,Finance,Financial Analyst,2,Chennai,Bachelor's,2023-02-13,,Active,850000,3,46,42,5
+EMP1517,Joseph Menon,Male,1993-08-17,33,Marketing,Marketing Specialist,2,Mumbai,Bachelor's,2018-10-10,,Active,641000,3,66,36,6
+EMP1518,Isha Khan,Female,1993-10-20,33,Finance,Senior Financial Analyst,3,Bengaluru,Bachelor's,2021-06-22,,Active,1213000,2,53,37,4
+EMP1519,Aditya Kaur,Male,1994-05-29,32,Human Resources,Junior HR Specialist,1,Chennai,Bachelor's,2017-10-27,,Active,450000,4,79,24,4
+EMP1520,Aditya Das,Male,1993-02-25,33,Human Resources,HR Specialist,2,Chennai,Bachelor's,2017-11-11,,Active,650000,3,97,14,4
+EMP1521,Meera Menon,Female,1989-10-11,37,Sales,Junior Sales Executive,1,Chennai,Master's,2017-12-04,,Active,373000,3,85,14,7
+EMP1522,Kavya Chatterjee,Female,1986-03-08,40,Finance,Senior Financial Analyst,3,Bengaluru,Master's,2015-01-05,,Active,1605000,2,57,32,8
+EMP1523,Pooja Verma,Female,1987-04-17,39,Engineering,Lead Software Engineer,4,Chennai,Master's,2021-05-26,,Active,2430000,3,61,25,7
+EMP1524,Joseph Singh,Male,1995-03-10,31,Sales,Sales Executive,2,Chennai,Master's,2017-07-25,,Active,935000,2,63,15,4
+EMP1525,Vivaan Kaur,Male,1995-08-10,31,Sales,Sales Executive,2,Mumbai,Bachelor's,2024-08-02,2026-01-14,Terminated,762000,5,76,38,5
+EMP1526,Siddharth Sharma,Male,2002-04-26,24,Marketing,Marketing Specialist,2,Delhi,Bachelor's,2024-05-09,2024-08-01,Terminated,615000,5,98,32,5
+EMP1527,Karan Shah,Male,1995-06-27,31,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2024-12-23,,Active,861000,4,80,40,6
+EMP1528,Aarav Sharma,Male,2004-05-07,22,Finance,Financial Analyst,2,Pune,Bachelor's,2026-01-12,,Active,718000,4,69,32,3
+EMP1529,Diya Patel,Female,1992-06-19,34,Operations,Senior Operations Analyst,3,Pune,Bachelor's,2016-10-10,2020-12-27,Terminated,1003000,4,71,1,4
+EMP1530,Aditya Iyer,Male,2004-08-18,22,Customer Support,Junior Support Associate,1,Mumbai,Diploma,2026-09-21,2026-11-11,Terminated,341000,3,76,50,5
+EMP1531,Meera Iyer,Female,1984-06-27,42,Sales,Senior Sales Executive,3,Mumbai,Diploma,2021-02-03,,Active,1143000,2,64,51,6
+EMP1532,Isha Mehta,Female,1989-11-21,37,Sales,Sales Executive,2,Bengaluru,Bachelor's,2023-11-23,,Active,812000,4,83,51,3
+EMP1533,Rohan Khan,Male,1996-06-10,30,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2023-04-23,,Active,1040000,1,79,41,5
+EMP1534,Ananya Kulkarni,Female,1995-07-25,31,Customer Support,Junior Support Associate,1,Bengaluru,Master's,2021-02-02,,Active,346000,3,59,17,5
+EMP1535,Aarav Menon,Male,1990-04-29,36,Finance,Financial Analyst,2,Bengaluru,Bachelor's,2013-11-29,,Active,800000,4,72,26,6
+EMP1536,Siddharth Kulkarni,Male,1979-05-09,47,Human Resources,HR Specialist,2,Chennai,Bachelor's,2026-09-13,,Active,662000,4,74,32,4
+EMP1537,Diya Khan,Female,1995-05-17,31,Customer Support,Junior Support Associate,1,Bengaluru,Master's,2020-11-26,2021-07-29,Terminated,313000,5,97,26,3
+EMP1538,Kavya Das,Female,1995-07-18,31,Engineering,Software Engineer,2,Delhi,Diploma,2019-10-24,,Active,995000,3,52,31,1
+EMP1539,Siddharth Verma,Male,2000-08-11,26,Customer Support,Senior Support Associate,3,Delhi,Bachelor's,2025-04-08,,Active,1112000,4,67,33,1
+EMP1540,Imran Chatterjee,Male,1979-02-20,47,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2024-02-02,,Active,718000,4,84,12,1
+EMP1541,Priya Kaur,Female,1990-08-01,36,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2021-04-13,,Active,688000,5,85,44,2
+EMP1542,Pooja Nair,Female,1995-10-04,31,Sales,Sales Executive,2,Delhi,Bachelor's,2023-01-30,,Active,731000,4,77,18,4
+EMP1543,Priya Khan,Female,1976-11-17,50,Engineering,Lead Software Engineer,4,Mumbai,Bachelor's,2012-01-21,,Active,2491000,3,52,11,5
+EMP1544,Riya Kaur,Female,1988-04-08,38,Operations,Senior Operations Analyst,3,Mumbai,Diploma,2011-12-07,,Active,837000,4,68,14,5
+EMP1545,Imran Joshi,Male,1992-05-21,34,Engineering,Senior Software Engineer,3,Pune,Doctorate,2016-05-17,,Active,1419000,1,46,27,6
+EMP1546,Pooja Iyer,Female,1983-07-19,43,Marketing,Lead Marketing Specialist,4,Bengaluru,Master's,2014-11-21,,Active,1765000,4,65,32,7
+EMP1547,Fatima Chatterjee,Female,1997-03-17,29,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2025-11-05,,Active,629000,1,64,18,9
+EMP1548,Aarav Verma,Male,2001-04-11,25,Operations,Junior Operations Analyst,1,Hyderabad,Diploma,2023-02-20,,Active,383000,3,73,24,2
+EMP1549,Karan Patel,Male,1978-09-11,48,Sales,Lead Sales Executive,4,Pune,Bachelor's,2019-06-24,,Active,2648000,3,56,31,5
+EMP1550,Karan Shah,Male,1998-11-25,28,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2023-07-02,,Active,964000,2,74,41,4
+EMP1551,Manish Rao,Male,1983-08-01,43,Customer Support,Lead Support Associate,4,Chennai,Bachelor's,2013-09-02,2025-07-02,Terminated,1207000,3,57,20,5
+EMP1552,Meera Khan,Female,1994-09-23,32,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2016-01-20,,Active,437000,3,70,29,7
+EMP1553,Karan Mehta,Male,1994-07-02,32,Human Resources,HR Specialist,2,Chennai,Bachelor's,2024-07-11,,Active,579000,3,82,20,0
+EMP1554,Riya Mehta,Female,1986-11-30,40,Engineering,Senior Software Engineer,3,Pune,Master's,2022-12-06,,Active,1566000,4,69,51,5
+EMP1555,Manish Patel,Male,2004-03-20,22,Operations,Junior Operations Analyst,1,Mumbai,Master's,2026-06-01,,Active,424000,1,58,37,13
+EMP1556,Karan Fernandes,Male,1991-08-11,35,Engineering,Software Engineer,2,Pune,Master's,2025-04-25,,Active,793000,4,68,20,3
+EMP1557,Arjun Rao,Male,1998-02-21,28,Customer Support,Senior Support Associate,3,Mumbai,Bachelor's,2023-10-04,,Active,839000,3,80,32,5
+EMP1558,Priya Gupta,Female,1979-01-14,47,Finance,Head - Financial Analyst,5,Hyderabad,Bachelor's,2020-10-15,,Active,3676000,4,76,36,8
+EMP1559,Rohan Iyer,Male,1996-02-13,30,Operations,Operations Analyst,2,Delhi,Master's,2021-08-17,,Active,654000,1,55,41,3
+EMP1560,Sneha Sharma,Female,1999-07-21,27,Customer Support,Support Associate,2,Delhi,Master's,2024-02-20,,Active,502000,1,66,60,13
+EMP1561,Kavya Nair,Non-binary,2004-01-13,22,Human Resources,Junior HR Specialist,1,Pune,Bachelor's,2026-02-02,,Active,353000,3,52,37,3
+EMP1562,Sneha Rao,Female,1989-11-23,37,Human Resources,Senior HR Specialist,3,Hyderabad,Bachelor's,2013-05-05,,Active,1140000,3,63,44,4
+EMP1563,Rahul Gupta,Male,1981-05-06,45,Sales,Lead Sales Executive,4,Mumbai,Master's,2013-01-01,2021-12-04,Terminated,1693000,3,65,29,2
+EMP1564,Aarav Khan,Male,1996-12-07,29,Marketing,Marketing Specialist,2,Mumbai,Bachelor's,2023-01-22,2026-09-15,Terminated,704000,4,86,36,4
+EMP1565,Pooja Menon,Female,1980-03-03,46,Finance,Financial Analyst,2,Chennai,Bachelor's,2022-05-03,,Active,782000,3,61,18,3
+EMP1566,Imran Das,Male,1985-07-02,41,Engineering,Software Engineer,2,Pune,Bachelor's,2016-07-16,,Active,934000,3,65,32,4
+EMP1567,Ananya Joshi,Female,1995-08-09,31,Operations,Operations Analyst,2,Pune,Bachelor's,2022-02-25,,Active,703000,3,80,35,5
+EMP1568,Aarav Khan,Male,1990-02-03,36,Engineering,Senior Software Engineer,3,Delhi,Master's,2022-10-15,,Active,1320000,4,71,54,5
+EMP1569,Rahul Joshi,Male,1987-05-30,39,Engineering,Senior Software Engineer,3,Bengaluru,Master's,2015-07-17,,Active,1554000,2,60,27,7
+EMP1570,Joseph Gupta,Male,1990-05-17,36,Marketing,Lead Marketing Specialist,4,Pune,Diploma,2016-01-06,,Active,1739000,2,61,39,9
+EMP1571,Aditya Menon,Male,1996-10-07,30,Operations,Operations Analyst,2,Bengaluru,Master's,2021-11-02,,Active,589000,5,77,46,5
+EMP1572,Sneha Kaur,Female,1989-11-19,37,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2016-01-16,,Active,772000,5,88,38,3
+EMP1573,Diya Chatterjee,Female,1994-02-26,32,Operations,Operations Analyst,2,Hyderabad,Bachelor's,2021-09-01,,Active,567000,4,70,53,4
+EMP1574,Manish Khan,Male,1997-10-11,29,Engineering,Lead Software Engineer,4,Bengaluru,Bachelor's,2023-06-01,,Active,2071000,4,66,34,3
+EMP1575,Siddharth Mehta,Male,1991-09-27,35,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2017-05-21,,Active,878000,4,61,13,3
+EMP1576,Fatima Kaur,Female,1981-01-08,45,Engineering,Head - Software Engineer,5,Chennai,Bachelor's,2026-02-14,2026-08-27,Terminated,3613000,5,85,37,4
+EMP1577,Imran Khan,Male,1991-08-12,35,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2023-09-08,2026-05-03,Terminated,1662000,3,69,12,5
+EMP1578,Sneha Iyer,Female,2003-03-03,23,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2025-07-05,,Active,540000,4,85,24,11
+EMP1579,Diya Kulkarni,Female,1999-04-22,27,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2026-02-07,,Active,525000,3,65,43,8
+EMP1580,Karan Reddy,Male,1994-02-28,32,Finance,Financial Analyst,2,Pune,Bachelor's,2019-11-02,2025-04-12,Terminated,672000,3,87,26,5
+EMP1581,Rohan Bose,Male,1988-11-18,38,Customer Support,Support Associate,2,Chennai,Master's,2020-11-10,,Active,563000,4,70,28,4
+EMP1582,Riya Singh,Female,1990-05-16,36,Sales,Sales Executive,2,Pune,Master's,2024-02-06,,Active,796000,3,62,13,7
+EMP1583,Vivaan Shah,Male,1989-12-31,36,Sales,Sales Executive,2,Pune,Bachelor's,2015-12-17,,Active,922000,4,54,34,5
+EMP1584,Sneha Iyer,Female,1991-12-21,34,Engineering,Lead Software Engineer,4,Mumbai,Master's,2020-01-16,,Active,1952000,2,55,39,6
+EMP1585,Diya Reddy,Female,1988-08-12,38,Finance,Financial Analyst,2,Pune,Master's,2016-12-10,2018-01-10,Terminated,854000,4,86,23,5
+EMP1586,Siddharth Gupta,Male,1995-07-27,31,Operations,Junior Operations Analyst,1,Pune,Bachelor's,2024-11-15,,Active,338000,2,62,33,5
+EMP1587,Isha Reddy,Female,1991-09-05,35,Operations,Operations Analyst,2,Mumbai,Bachelor's,2020-12-08,,Active,716000,4,89,37,4
+EMP1588,Maria Kaur,Female,2004-04-17,22,Engineering,Junior Software Engineer,1,Mumbai,Doctorate,2026-02-07,,Active,604000,2,50,52,8
+EMP1589,Aditya Khan,Male,1997-03-15,29,Operations,Operations Analyst,2,Pune,Bachelor's,2024-06-19,,Active,650000,4,78,49,3
+EMP1590,Ananya Mehta,Female,1998-12-20,27,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2023-03-15,,Active,560000,5,82,17,3
+EMP1591,Priya Menon,Female,1980-06-15,46,Marketing,Senior Marketing Specialist,3,Mumbai,Bachelor's,2021-04-14,,Active,1154000,3,74,44,5
+EMP1592,Neha Khan,Female,1986-01-12,40,Customer Support,Senior Support Associate,3,Chennai,Master's,2012-04-25,,Active,916000,5,95,32,9
+EMP1593,Pooja Mehta,Female,1985-02-17,41,Engineering,Head - Software Engineer,5,Delhi,Bachelor's,2018-10-19,2023-01-10,Terminated,3914000,5,85,38,3
+EMP1594,Vivaan Patel,Male,1998-01-16,28,Marketing,Marketing Specialist,2,Bengaluru,Doctorate,2024-11-22,2026-05-15,Terminated,698000,4,74,60,5
+EMP1595,Fatima Patel,Female,1992-09-26,34,Operations,Operations Analyst,2,Bengaluru,Master's,2016-06-14,2024-01-03,Terminated,612000,5,61,31,6
+EMP1596,Pooja Nair,Female,1996-05-06,30,Sales,Junior Sales Executive,1,Hyderabad,Diploma,2022-12-12,,Active,486000,5,87,50,4
+EMP1597,Rahul Sharma,Male,2000-03-18,26,Customer Support,Support Associate,2,Pune,Bachelor's,2025-12-14,,Active,655000,5,77,33,2
+EMP1598,Aarav Reddy,Male,2000-07-17,26,Engineering,Software Engineer,2,Hyderabad,Diploma,2024-09-22,,Active,841000,4,70,17,4
+EMP1599,Diya Mehta,Female,1982-12-30,43,Sales,Sales Executive,2,Mumbai,Diploma,2020-10-08,,Active,772000,3,90,32,9
+EMP1600,Sneha Kaur,Female,1998-12-21,27,Marketing,Junior Marketing Specialist,1,Bengaluru,Bachelor's,2024-07-26,2026-09-28,Terminated,511000,2,57,23,7
+EMP1601,Aarav Mehta,Male,1994-08-19,32,Marketing,Junior Marketing Specialist,1,Chennai,Master's,2019-09-10,,Active,394000,3,82,57,4
+EMP1602,Isha Khan,Female,1999-04-05,27,Operations,Junior Operations Analyst,1,Chennai,Master's,2023-06-30,,Active,332000,4,70,51,2
+EMP1603,Siddharth Patel,Male,1998-03-16,28,Engineering,Senior Software Engineer,3,Mumbai,Master's,2026-06-03,2026-09-17,Terminated,1642000,2,59,29,5
+EMP1604,Priya Verma,Female,1984-02-06,42,Customer Support,Senior Support Associate,3,Delhi,Master's,2026-08-14,,Active,962000,4,63,30,5
+EMP1605,Rohan Das,Male,1982-03-20,44,Finance,Lead Financial Analyst,4,Delhi,Bachelor's,2022-01-02,,Active,2179000,3,62,14,2
+EMP1606,Siddharth Mehta,Male,1988-01-16,38,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2015-11-06,2025-04-08,Terminated,536000,3,51,33,4
+EMP1607,Fatima Verma,Female,1985-06-16,41,Engineering,Lead Software Engineer,4,Pune,Diploma,2018-12-29,,Active,2525000,3,68,20,4
+EMP1608,Karan Gupta,Male,1984-06-10,42,Operations,Senior Operations Analyst,3,Pune,Diploma,2013-03-20,,Active,1018000,4,73,20,3
+EMP1609,Manish Nair,Male,1990-08-04,36,Marketing,Marketing Specialist,2,Chennai,Bachelor's,2023-03-11,,Active,693000,3,77,33,3
+EMP1610,Isha Sharma,Female,1992-07-26,34,Marketing,Senior Marketing Specialist,3,Mumbai,Diploma,2021-08-25,,Active,1374000,3,68,32,4
+EMP1611,Arjun Kulkarni,Male,1981-07-27,45,Engineering,Lead Software Engineer,4,Mumbai,Bachelor's,2012-07-01,,Active,2504000,3,96,23,12
+EMP1612,Rahul Gupta,Male,2001-07-23,25,Engineering,Software Engineer,2,Delhi,Diploma,2023-02-09,,Active,986000,2,50,37,6
+EMP1613,Rahul Sharma,Male,1976-01-02,50,Operations,Head - Operations Analyst,5,Bengaluru,Bachelor's,2012-07-27,,Active,2780000,3,73,45,4
+EMP1614,Karan Gupta,Male,2001-09-03,25,Operations,Junior Operations Analyst,1,Bengaluru,Bachelor's,2025-07-22,2026-11-14,Terminated,393000,3,72,46,6
+EMP1615,Manish Reddy,Male,1990-06-17,36,Engineering,Senior Software Engineer,3,Chennai,Diploma,2018-05-29,,Active,1327000,3,73,38,5
+EMP1616,Rohan Singh,Male,1992-03-24,34,Sales,Sales Executive,2,Pune,Bachelor's,2017-09-10,,Active,640000,3,67,52,6
+EMP1617,Rohan Iyer,Male,1997-03-23,29,Finance,Financial Analyst,2,Bengaluru,Master's,2022-04-21,,Active,741000,3,74,13,6
+EMP1618,Imran Singh,Male,1996-12-31,29,Engineering,Senior Software Engineer,3,Pune,Master's,2025-07-04,2026-07-12,Terminated,1498000,2,73,14,6
+EMP1619,Priya Chatterjee,Female,1999-01-27,27,Engineering,Junior Software Engineer,1,Pune,Diploma,2025-04-04,,Active,470000,3,82,27,1
+EMP1620,Arjun Joshi,Male,1993-07-21,33,Marketing,Marketing Specialist,2,Delhi,Master's,2019-06-27,,Active,718000,4,78,15,1
+EMP1621,Neha Bose,Female,1993-12-16,32,Engineering,Junior Software Engineer,1,Delhi,Bachelor's,2017-06-21,,Active,495000,4,72,47,3
+EMP1622,Meera Reddy,Non-binary,1995-10-18,31,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2022-10-25,,Active,521000,1,54,20,4
+EMP1623,Siddharth Shah,Male,1996-08-12,30,Operations,Operations Analyst,2,Delhi,Bachelor's,2017-12-10,,Active,679000,2,76,36,2
+EMP1624,Riya Joshi,Female,1991-12-12,34,Customer Support,Senior Support Associate,3,Bengaluru,Diploma,2023-10-18,,Active,685000,3,54,5,5
+EMP1625,Arjun Khan,Male,1977-02-20,49,Sales,Lead Sales Executive,4,Delhi,Master's,2016-06-08,,Active,1861000,3,59,44,8
+EMP1626,Riya Iyer,Female,2000-10-13,26,Engineering,Software Engineer,2,Chennai,Bachelor's,2023-04-21,,Active,952000,3,66,25,6
+EMP1627,Manish Mehta,Male,1993-04-26,33,Sales,Lead Sales Executive,4,Mumbai,Master's,2017-07-27,,Active,2067000,2,62,26,5
+EMP1628,Vivaan Shah,Male,1986-09-06,40,Engineering,Head - Software Engineer,5,Bengaluru,Diploma,2015-01-24,,Active,3886000,3,74,36,3
+EMP1629,Isha Patel,Female,2002-06-02,24,Engineering,Junior Software Engineer,1,Delhi,Doctorate,2025-10-09,,Active,502000,4,80,19,2
+EMP1630,Riya Kaur,Female,1996-09-16,30,Marketing,Marketing Specialist,2,Bengaluru,Bachelor's,2023-05-19,,Active,547000,5,74,43,4
+EMP1631,Priya Gupta,Female,1998-02-25,28,Marketing,Marketing Specialist,2,Delhi,Master's,2025-04-18,,Active,641000,3,72,33,10
+EMP1632,Rahul Sharma,Male,1987-12-09,38,Engineering,Software Engineer,2,Chennai,Master's,2022-12-28,,Active,1015000,3,50,22,5
+EMP1633,Maria Shah,Female,1997-12-10,28,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2021-10-01,,Active,895000,4,87,38,3
+EMP1634,Rohan Singh,Male,1991-02-23,35,Finance,Junior Financial Analyst,1,Pune,Bachelor's,2018-02-21,,Active,606000,4,66,22,2
+EMP1635,Arjun Chatterjee,Male,1991-06-13,35,Engineering,Software Engineer,2,Hyderabad,Master's,2017-01-26,,Active,935000,4,64,17,5
+EMP1636,Diya Sharma,Female,1987-10-20,39,Sales,Lead Sales Executive,4,Bengaluru,Bachelor's,2024-05-29,,Active,1986000,4,67,37,5
+EMP1637,Nikhil Nair,Male,2000-05-27,26,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2026-06-03,,Active,572000,4,74,22,1
+EMP1638,Ananya Mehta,Female,1996-07-18,30,Sales,Sales Executive,2,Hyderabad,Diploma,2019-12-27,,Active,755000,3,61,39,5
+EMP1639,Manish Fernandes,Male,1987-03-31,39,Operations,Operations Analyst,2,Chennai,Bachelor's,2024-04-13,,Active,573000,4,94,33,8
+EMP1640,Sneha Verma,Female,2001-03-09,25,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2026-07-03,,Active,461000,4,86,27,2
+EMP1641,Nikhil Menon,Male,1999-01-17,27,Sales,Sales Executive,2,Mumbai,Bachelor's,2023-09-09,,Active,792000,4,65,63,3
+EMP1642,Imran Mehta,Male,1998-01-26,28,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2021-11-02,,Active,818000,3,84,80,5
+EMP1643,Isha Sharma,Female,1985-07-08,41,Engineering,Senior Software Engineer,3,Mumbai,Bachelor's,2026-09-13,,Active,1355000,3,59,39,6
+EMP1644,Vivaan Kulkarni,Male,2000-11-13,26,Marketing,Junior Marketing Specialist,1,Chennai,Bachelor's,2023-06-05,,Active,486000,3,60,28,9
+EMP1645,Maria Khan,Female,1989-04-19,37,Customer Support,Senior Support Associate,3,Chennai,Master's,2016-11-08,,Active,726000,3,56,28,11
+EMP1646,Isha Shah,Female,1995-03-13,31,Human Resources,HR Specialist,2,Bengaluru,Bachelor's,2023-02-07,,Active,650000,3,68,42,6
+EMP1647,Rohan Gupta,Male,1993-07-10,33,Operations,Junior Operations Analyst,1,Chennai,Bachelor's,2024-08-24,,Active,396000,3,89,39,4
+EMP1648,Imran Sharma,Male,1994-03-16,32,Engineering,Software Engineer,2,Mumbai,Bachelor's,2019-10-24,,Active,958000,3,54,22,6
+EMP1649,Imran Verma,Male,2001-07-13,25,Operations,Junior Operations Analyst,1,Mumbai,Bachelor's,2023-08-11,,Active,384000,3,44,28,5
+EMP1650,Imran Patel,Male,1984-12-09,41,Sales,Junior Sales Executive,1,Delhi,Bachelor's,2026-01-27,,Active,458000,3,74,10,7
+EMP1651,Siddharth Kulkarni,Male,1986-08-17,40,Sales,Lead Sales Executive,4,Hyderabad,Diploma,2018-11-13,,Active,1687000,3,63,15,5
+EMP1652,Rohan Verma,Male,1990-01-02,36,Sales,Lead Sales Executive,4,Bengaluru,Master's,2023-10-01,,Active,1559000,3,76,35,3
+EMP1653,Rahul Reddy,Male,1992-05-30,34,Finance,Senior Financial Analyst,3,Chennai,Bachelor's,2022-01-24,2022-03-26,Terminated,1215000,5,84,32,5
+EMP1654,Aditya Shah,Male,1989-02-17,37,Engineering,Senior Software Engineer,3,Hyderabad,Bachelor's,2023-03-23,,Active,1730000,3,58,37,6
+EMP1655,Neha Chatterjee,Female,1993-07-14,33,Sales,Junior Sales Executive,1,Mumbai,Bachelor's,2024-05-21,,Active,371000,3,72,16,8
+EMP1656,Siddharth Singh,Male,1997-06-08,29,Customer Support,Support Associate,2,Delhi,Master's,2024-03-09,,Active,532000,4,76,34,3
+EMP1657,Neha Kaur,Female,1984-03-05,42,Sales,Senior Sales Executive,3,Hyderabad,Bachelor's,2023-10-05,2025-07-03,Terminated,1333000,4,90,14,2
+EMP1658,Aarav Patel,Male,1984-03-21,42,Engineering,Senior Software Engineer,3,Hyderabad,Bachelor's,2019-07-08,,Active,1854000,5,76,27,4
+EMP1659,Vivaan Sharma,Male,1998-04-09,28,Sales,Sales Executive,2,Delhi,Bachelor's,2020-05-24,,Active,605000,4,73,29,2
+EMP1660,Pooja Patel,Female,1997-09-29,29,Engineering,Junior Software Engineer,1,Hyderabad,Master's,2022-04-28,,Active,558000,4,78,30,2
+EMP1661,Karan Patel,Male,2001-12-31,24,Operations,Junior Operations Analyst,1,Mumbai,Bachelor's,2024-04-20,,Active,425000,2,67,51,3
+EMP1662,Rahul Patel,Male,1977-12-11,48,Marketing,Lead Marketing Specialist,4,Chennai,Master's,2024-07-27,,Active,1764000,3,76,14,9
+EMP1663,Ananya Kulkarni,Female,1997-01-20,29,Sales,Junior Sales Executive,1,Bengaluru,Bachelor's,2020-10-18,2022-03-10,Terminated,442000,5,88,11,3
+EMP1664,Vivaan Gupta,Male,1999-11-13,27,Marketing,Junior Marketing Specialist,1,Delhi,Bachelor's,2025-11-30,,Active,407000,3,66,35,4
+EMP1665,Sneha Verma,Female,2004-03-11,22,Finance,Junior Financial Analyst,1,Pune,Bachelor's,2026-08-17,,Active,474000,3,73,29,3
+EMP1666,Aarav Kulkarni,Male,1994-04-28,32,Engineering,Software Engineer,2,Chennai,Bachelor's,2021-11-22,,Active,863000,3,98,17,8
+EMP1667,Priya Reddy,Female,1996-04-09,30,Sales,Sales Executive,2,Mumbai,Bachelor's,2025-02-02,2026-03-12,Terminated,845000,3,72,17,8
+EMP1668,Aditya Joshi,Male,1995-04-15,31,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2016-12-10,,Active,505000,3,64,58,4
+EMP1669,Arjun Rao,Male,1981-07-26,45,Finance,Head - Financial Analyst,5,Pune,Bachelor's,2013-01-14,,Active,3267000,3,77,27,5
+EMP1670,Meera Kaur,Female,1997-09-23,29,Operations,Operations Analyst,2,Pune,Bachelor's,2022-10-27,,Active,651000,3,70,39,2
+EMP1671,Siddharth Menon,Male,1991-04-14,35,Sales,Junior Sales Executive,1,Chennai,Bachelor's,2017-06-18,,Active,491000,4,78,37,7
+EMP1672,Arjun Joshi,Male,2000-03-14,26,Finance,Junior Financial Analyst,1,Bengaluru,Bachelor's,2024-09-24,,Active,461000,1,40,39,6
+EMP1673,Vivaan Singh,Male,1996-02-22,30,Engineering,Software Engineer,2,Pune,Bachelor's,2019-04-24,,Active,786000,3,78,16,7
+EMP1674,Priya Joshi,Female,1993-10-03,33,Operations,Junior Operations Analyst,1,Delhi,Bachelor's,2017-09-14,2021-01-01,Terminated,448000,2,74,9,2
+EMP1675,Pooja Chatterjee,Female,1988-08-19,38,Finance,Senior Financial Analyst,3,Hyderabad,Diploma,2023-06-09,,Active,1388000,3,92,29,4
+EMP1676,Joseph Nair,Male,2002-02-24,24,Engineering,Software Engineer,2,Hyderabad,Master's,2024-12-05,,Active,835000,3,60,33,5
+EMP1677,Siddharth Iyer,Male,1997-09-13,29,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2025-08-14,,Active,493000,4,71,44,4
+EMP1678,Siddharth Patel,Male,1987-01-21,39,Engineering,Senior Software Engineer,3,Hyderabad,Bachelor's,2024-01-29,,Active,1614000,3,64,23,4
+EMP1679,Aarav Chatterjee,Male,1983-12-23,42,Operations,Lead Operations Analyst,4,Hyderabad,Bachelor's,2020-10-06,,Active,1457000,3,73,29,4
+EMP1680,Maria Singh,Non-binary,1990-05-24,36,Operations,Lead Operations Analyst,4,Bengaluru,Master's,2023-11-08,,Active,1626000,3,87,7,5
+EMP1681,Nikhil Mehta,Male,1990-03-31,36,Engineering,Senior Software Engineer,3,Hyderabad,Master's,2020-10-23,,Active,1463000,2,87,27,10
+EMP1682,Maria Iyer,Female,1990-07-05,36,Engineering,Senior Software Engineer,3,Chennai,Master's,2013-05-01,,Active,1540000,4,67,36,8
+EMP1683,Riya Rao,Female,1995-10-17,31,Marketing,Marketing Specialist,2,Delhi,Diploma,2025-05-11,,Active,795000,4,77,38,5
+EMP1684,Nikhil Joshi,Male,1985-04-04,41,Sales,Lead Sales Executive,4,Delhi,Bachelor's,2021-12-08,,Active,1934000,3,76,17,7
+EMP1685,Meera Patel,Female,1994-10-24,32,Sales,Junior Sales Executive,1,Bengaluru,Bachelor's,2024-07-20,,Active,427000,3,76,46,5
+EMP1686,Isha Patel,Female,2002-04-14,24,Engineering,Junior Software Engineer,1,Chennai,Master's,2024-08-22,,Active,581000,2,66,31,10
+EMP1687,Aditya Kulkarni,Male,1993-05-07,33,Sales,Sales Executive,2,Mumbai,Bachelor's,2021-01-21,,Active,660000,3,73,46,2
+EMP1688,Rohan Nair,Male,1995-07-17,31,Customer Support,Junior Support Associate,1,Hyderabad,Master's,2022-06-19,,Active,388000,5,87,16,3
+EMP1689,Aarav Iyer,Male,1998-01-25,28,Engineering,Software Engineer,2,Delhi,Master's,2021-03-12,,Active,896000,3,61,28,6
+EMP1690,Diya Shah,Female,1996-01-17,30,Marketing,Marketing Specialist,2,Bengaluru,Bachelor's,2022-09-16,2023-04-01,Terminated,700000,3,78,26,3
+EMP1691,Priya Patel,Female,1985-07-13,41,Sales,Senior Sales Executive,3,Delhi,Master's,2015-11-07,,Active,1118000,3,72,27,2
+EMP1692,Pooja Kaur,Female,1984-03-20,42,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2019-08-30,,Active,1465000,5,97,38,5
+EMP1693,Rohan Iyer,Male,2004-01-14,22,Engineering,Junior Software Engineer,1,Pune,Diploma,2025-12-15,,Active,557000,3,75,45,4
+EMP1694,Siddharth Kaur,Male,1997-08-23,29,Marketing,Junior Marketing Specialist,1,Mumbai,Bachelor's,2019-11-21,2021-11-07,Terminated,413000,5,72,19,2
+EMP1695,Siddharth Chatterjee,Male,1986-12-08,39,Operations,Junior Operations Analyst,1,Chennai,Bachelor's,2016-06-08,,Active,403000,2,58,27,7
+EMP1696,Aarav Shah,Male,1995-05-23,31,Human Resources,Junior HR Specialist,1,Delhi,Master's,2017-11-21,2024-07-26,Terminated,450000,4,73,46,4
+EMP1697,Isha Reddy,Female,1986-12-10,39,Operations,Operations Analyst,2,Bengaluru,Bachelor's,2013-07-07,,Active,718000,4,73,22,6
+EMP1698,Joseph Reddy,Male,1996-10-19,30,Customer Support,Senior Support Associate,3,Chennai,Bachelor's,2024-05-24,2025-03-28,Terminated,934000,3,69,51,5
+EMP1699,Meera Das,Female,1997-01-01,29,Customer Support,Junior Support Associate,1,Delhi,Master's,2022-04-13,2022-08-21,Terminated,406000,3,74,27,7
+EMP1700,Arjun Kaur,Male,1992-06-13,34,Sales,Sales Executive,2,Mumbai,Bachelor's,2023-12-26,,Active,804000,3,76,29,8
+EMP1701,Meera Kulkarni,Female,2000-03-24,26,Finance,Junior Financial Analyst,1,Bengaluru,Diploma,2024-12-18,2025-08-24,Terminated,447000,4,69,44,3
+EMP1702,Karan Shah,Male,1983-09-25,43,Human Resources,Lead HR Specialist,4,Bengaluru,Master's,2017-06-12,,Active,1715000,3,69,20,9
+EMP1703,Nikhil Joshi,Male,1998-09-23,28,Operations,Operations Analyst,2,Mumbai,Bachelor's,2020-03-28,,Active,585000,3,68,60,4
+EMP1704,Siddharth Gupta,Male,1999-09-20,27,Engineering,Software Engineer,2,Chennai,Diploma,2025-04-29,,Active,839000,1,57,14,11
+EMP1705,Rohan Nair,Male,1990-10-15,36,Engineering,Senior Software Engineer,3,Hyderabad,Bachelor's,2026-04-12,,Active,1385000,3,61,25,3
+EMP1706,Maria Nair,Female,1991-10-01,35,Operations,Senior Operations Analyst,3,Mumbai,Master's,2018-02-07,,Active,1173000,2,63,56,8
+EMP1707,Siddharth Singh,Male,1998-11-25,28,Operations,Senior Operations Analyst,3,Hyderabad,Diploma,2023-09-01,,Active,928000,4,80,31,1
+EMP1708,Priya Gupta,Female,1997-06-03,29,Sales,Senior Sales Executive,3,Pune,Diploma,2020-11-30,,Active,1118000,3,83,42,7
+EMP1709,Nikhil Kaur,Male,1991-07-05,35,Customer Support,Lead Support Associate,4,Hyderabad,Master's,2014-12-03,,Active,1067000,3,67,52,3
+EMP1710,Karan Chatterjee,Male,1990-01-27,36,Operations,Senior Operations Analyst,3,Bengaluru,Bachelor's,2024-01-12,,Active,840000,3,80,30,7
+EMP1711,Vivaan Kaur,Male,1994-10-07,32,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2025-04-28,,Active,448000,4,95,24,3
+EMP1712,Siddharth Iyer,Male,1985-12-12,40,Marketing,Marketing Specialist,2,Bengaluru,Bachelor's,2012-07-14,,Active,687000,5,95,20,3
+EMP1713,Imran Chatterjee,Male,1993-04-30,33,Sales,Sales Executive,2,Pune,Diploma,2015-01-10,,Active,702000,1,59,37,10
+EMP1714,Isha Nair,Female,1999-04-26,27,Customer Support,Support Associate,2,Pune,Bachelor's,2023-09-27,,Active,514000,4,67,24,6
+EMP1715,Vivaan Iyer,Non-binary,1996-05-05,30,Engineering,Senior Software Engineer,3,Pune,Master's,2023-05-12,2023-11-03,Terminated,1599000,3,54,33,2
+EMP1716,Aarav Khan,Male,1992-08-15,34,Sales,Junior Sales Executive,1,Chennai,Bachelor's,2025-11-04,,Active,480000,4,67,19,4
+EMP1717,Priya Kaur,Female,2001-04-09,25,Operations,Operations Analyst,2,Pune,Bachelor's,2023-04-30,,Active,715000,3,58,32,11
+EMP1718,Isha Singh,Female,1999-12-15,26,Engineering,Software Engineer,2,Chennai,Master's,2025-02-09,,Active,916000,4,86,39,3
+EMP1719,Joseph Patel,Male,1989-04-30,37,Finance,Senior Financial Analyst,3,Delhi,Diploma,2015-03-21,,Active,1132000,3,72,36,5
+EMP1720,Karan Chatterjee,Male,1998-03-02,28,Marketing,Marketing Specialist,2,Bengaluru,Master's,2023-11-22,,Active,619000,3,60,46,1
+EMP1721,Kavya Fernandes,Female,1994-04-18,32,Engineering,Junior Software Engineer,1,Chennai,Master's,2017-10-13,,Active,670000,3,83,22,3
+EMP1722,Joseph Patel,Male,1994-01-14,32,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2022-05-02,,Active,555000,3,72,29,4
+EMP1723,Arjun Khan,Male,1980-09-29,46,Operations,Senior Operations Analyst,3,Mumbai,Bachelor's,2022-11-26,,Active,950000,3,84,19,4
+EMP1724,Nikhil Gupta,Male,1996-06-28,30,Customer Support,Junior Support Associate,1,Delhi,Bachelor's,2025-11-03,,Active,347000,3,54,39,4
+EMP1725,Arjun Kaur,Male,1999-01-05,27,Operations,Operations Analyst,2,Hyderabad,Master's,2025-01-02,,Active,775000,3,72,21,7
+EMP1726,Arjun Gupta,Male,1994-07-15,32,Human Resources,Senior HR Specialist,3,Pune,Bachelor's,2019-07-22,,Active,1099000,3,71,28,3
+EMP1727,Aarav Joshi,Male,1984-08-29,42,Sales,Senior Sales Executive,3,Chennai,Bachelor's,2018-10-29,,Active,1307000,3,67,21,3
+EMP1728,Ananya Singh,Female,1982-05-04,44,Engineering,Senior Software Engineer,3,Delhi,Master's,2016-04-29,2016-12-12,Terminated,1673000,3,63,39,4
+EMP1729,Aditya Reddy,Male,1986-04-12,40,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2013-05-09,,Active,912000,4,79,28,5
+EMP1730,Rohan Joshi,Male,1994-07-01,32,Human Resources,Junior HR Specialist,1,Mumbai,Bachelor's,2023-10-23,,Active,350000,3,53,23,6
+EMP1731,Nikhil Shah,Male,1979-06-01,47,Engineering,Senior Software Engineer,3,Mumbai,Master's,2024-11-29,,Active,1740000,4,85,45,5
+EMP1732,Joseph Iyer,Male,2001-10-10,25,Engineering,Junior Software Engineer,1,Mumbai,Diploma,2022-12-24,,Active,579000,3,75,23,5
+EMP1733,Siddharth Chatterjee,Male,1996-02-21,30,Operations,Operations Analyst,2,Chennai,Bachelor's,2018-04-28,,Active,556000,2,58,38,9
+EMP1734,Nikhil Khan,Male,1988-09-13,38,Marketing,Head - Marketing Specialist,5,Hyderabad,Bachelor's,2015-02-18,,Active,2946000,3,95,46,4
+EMP1735,Nikhil Reddy,Male,2003-04-14,23,Sales,Junior Sales Executive,1,Chennai,Bachelor's,2025-04-27,2026-05-23,Terminated,350000,5,68,28,2
+EMP1736,Sneha Rao,Female,1985-01-03,41,Human Resources,Senior HR Specialist,3,Pune,Bachelor's,2012-07-03,,Active,1111000,2,73,29,5
+EMP1737,Aarav Nair,Male,1985-11-01,41,Engineering,Lead Software Engineer,4,Bengaluru,Bachelor's,2024-10-24,,Active,2248000,3,51,40,4
+EMP1738,Maria Menon,Female,1977-02-17,49,Engineering,Lead Software Engineer,4,Mumbai,Master's,2012-06-22,2021-04-14,Terminated,2387000,3,55,17,8
+EMP1739,Diya Patel,Female,1995-07-06,31,Sales,Sales Executive,2,Chennai,Bachelor's,2025-08-29,2025-12-12,Terminated,663000,1,61,41,2
+EMP1740,Vivaan Verma,Male,1993-10-01,33,Engineering,Junior Software Engineer,1,Chennai,Bachelor's,2022-10-29,,Active,740000,3,72,6,4
+EMP1741,Maria Reddy,Female,1994-05-29,32,Engineering,Senior Software Engineer,3,Mumbai,Diploma,2022-07-29,,Active,1482000,2,45,20,7
+EMP1742,Imran Shah,Male,1994-04-24,32,Sales,Sales Executive,2,Chennai,Bachelor's,2022-08-06,,Active,683000,3,59,33,8
+EMP1743,Aarav Mehta,Male,1994-10-02,32,Customer Support,Junior Support Associate,1,Hyderabad,Bachelor's,2017-05-17,,Active,323000,3,74,39,7
+EMP1744,Neha Nair,Female,1975-06-20,51,Marketing,Lead Marketing Specialist,4,Delhi,Doctorate,2023-01-18,,Active,1935000,3,71,20,5
+EMP1745,Nikhil Iyer,Male,1994-08-19,32,Operations,Operations Analyst,2,Mumbai,Bachelor's,2024-01-21,,Active,612000,2,57,22,2
+EMP1746,Diya Joshi,Female,1983-04-27,43,Sales,Senior Sales Executive,3,Hyderabad,Master's,2020-07-24,,Active,1196000,4,80,34,5
+EMP1747,Aditya Kulkarni,Male,1992-07-23,34,Human Resources,HR Specialist,2,Chennai,Master's,2021-06-18,2026-09-27,Terminated,629000,2,60,26,6
+EMP1748,Siddharth Shah,Male,1998-08-10,28,Operations,Junior Operations Analyst,1,Hyderabad,Bachelor's,2025-01-28,,Active,398000,3,80,31,6
+EMP1749,Fatima Khan,Female,1989-09-25,37,Finance,Senior Financial Analyst,3,Chennai,Bachelor's,2014-08-21,,Active,1200000,3,64,29,5
+EMP1750,Pooja Rao,Female,2003-06-01,23,Marketing,Marketing Specialist,2,Delhi,Bachelor's,2025-02-06,,Active,739000,2,65,34,7
+EMP1751,Karan Iyer,Male,1998-01-15,28,Customer Support,Support Associate,2,Chennai,Bachelor's,2019-12-10,,Active,489000,4,86,23,8
+EMP1752,Neha Mehta,Female,1996-12-28,29,Human Resources,HR Specialist,2,Delhi,Bachelor's,2022-06-01,,Active,815000,3,72,31,3
+EMP1753,Maria Chatterjee,Female,1992-01-29,34,Operations,Senior Operations Analyst,3,Chennai,Master's,2015-06-03,,Active,1130000,5,80,12,2
+EMP1754,Karan Khan,Male,1997-07-19,29,Customer Support,Junior Support Associate,1,Bengaluru,Master's,2022-12-18,,Active,290000,5,82,30,3
+EMP1755,Priya Reddy,Female,1980-09-10,46,Customer Support,Head - Support Associate,5,Chennai,Bachelor's,2012-07-29,,Active,1977000,4,56,30,1
+EMP1756,Rohan Singh,Male,1993-03-12,33,Marketing,Marketing Specialist,2,Mumbai,Master's,2023-11-10,,Active,760000,3,60,36,12
+EMP1757,Isha Chatterjee,Female,1993-05-07,33,Sales,Senior Sales Executive,3,Delhi,Bachelor's,2025-10-08,,Active,1497000,3,53,32,7
+EMP1758,Meera Reddy,Female,1992-05-30,34,Operations,Operations Analyst,2,Bengaluru,Master's,2016-02-17,,Active,601000,4,79,39,4
+EMP1759,Pooja Shah,Female,1998-12-09,27,Marketing,Marketing Specialist,2,Hyderabad,Bachelor's,2021-06-04,2022-01-29,Terminated,828000,3,71,34,7
+EMP1760,Imran Fernandes,Male,1987-06-27,39,Sales,Sales Executive,2,Delhi,Diploma,2018-04-10,2022-08-19,Terminated,885000,3,82,46,4
+EMP1761,Joseph Singh,Male,1988-08-03,38,Sales,Senior Sales Executive,3,Chennai,Doctorate,2015-04-10,,Active,1379000,2,75,31,7
+EMP1762,Arjun Mehta,Male,1984-02-02,42,Engineering,Lead Software Engineer,4,Delhi,Bachelor's,2016-08-13,,Active,2390000,3,60,12,10
+EMP1763,Priya Gupta,Female,1990-05-18,36,Operations,Operations Analyst,2,Delhi,Master's,2012-09-30,,Active,616000,3,76,30,4
+EMP1764,Pooja Fernandes,Female,1975-12-14,50,Operations,Lead Operations Analyst,4,Chennai,Bachelor's,2012-09-16,,Active,1439000,4,74,22,5
+EMP1765,Meera Das,Female,1996-10-25,30,Marketing,Marketing Specialist,2,Pune,Master's,2018-11-16,2022-08-16,Terminated,687000,3,65,41,8
+EMP1766,Pooja Iyer,Female,1980-08-08,46,Sales,Lead Sales Executive,4,Chennai,Bachelor's,2018-04-15,,Active,1915000,4,64,42,3
+EMP1767,Rohan Mehta,Male,1991-05-14,35,Engineering,Software Engineer,2,Hyderabad,Master's,2014-08-13,,Active,965000,4,72,15,0
+EMP1768,Joseph Reddy,Male,2004-08-08,22,Sales,Senior Sales Executive,3,Mumbai,Bachelor's,2026-01-24,,Active,1398000,4,62,31,0
+EMP1769,Diya Mehta,Female,1990-12-28,35,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2023-06-23,,Active,679000,3,71,39,1
+EMP1770,Rahul Mehta,Male,1997-11-29,29,Sales,Sales Executive,2,Pune,Bachelor's,2019-02-13,,Active,783000,3,84,31,10
+EMP1771,Meera Gupta,Female,1990-09-17,36,Sales,Junior Sales Executive,1,Delhi,Bachelor's,2016-05-27,,Active,444000,2,62,15,5
+EMP1772,Nikhil Joshi,Male,1982-07-31,44,Marketing,Lead Marketing Specialist,4,Mumbai,Doctorate,2021-10-09,,Active,1919000,5,98,40,4
+EMP1773,Meera Patel,Female,1981-04-20,45,Finance,Senior Financial Analyst,3,Chennai,Bachelor's,2018-11-23,,Active,1019000,4,71,47,3
+EMP1774,Karan Gupta,Male,2003-06-19,23,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2025-12-29,,Active,574000,3,72,35,1
+EMP1775,Aarav Menon,Male,1970-08-26,56,Customer Support,Head - Support Associate,5,Hyderabad,Bachelor's,2026-08-31,,Active,2496000,3,70,20,4
+EMP1776,Joseph Kulkarni,Male,1984-02-25,42,Operations,Lead Operations Analyst,4,Chennai,Bachelor's,2012-06-26,,Active,1770000,4,64,34,6
+EMP1777,Riya Mehta,Female,1993-07-09,33,Engineering,Senior Software Engineer,3,Pune,Master's,2021-12-07,,Active,1323000,2,45,36,3
+EMP1778,Maria Khan,Female,1977-06-23,49,Engineering,Lead Software Engineer,4,Delhi,Bachelor's,2023-06-06,,Active,2047000,3,70,46,6
+EMP1779,Karan Gupta,Male,1995-09-03,31,Customer Support,Support Associate,2,Pune,Bachelor's,2017-06-29,,Active,466000,3,75,43,3
+EMP1780,Aditya Nair,Male,1986-07-10,40,Human Resources,HR Specialist,2,Hyderabad,Bachelor's,2022-12-27,,Active,790000,2,59,14,7
+EMP1781,Aarav Joshi,Male,1986-01-25,40,Engineering,Software Engineer,2,Chennai,Bachelor's,2016-11-16,,Active,839000,4,79,16,1
+EMP1782,Manish Khan,Male,1999-04-06,27,Engineering,Junior Software Engineer,1,Delhi,Master's,2026-05-27,,Active,505000,4,90,36,4
+EMP1783,Isha Chatterjee,Female,2002-06-06,24,Engineering,Senior Software Engineer,3,Mumbai,Bachelor's,2024-03-31,,Active,1490000,3,38,22,6
+EMP1784,Priya Reddy,Female,1983-09-05,43,Customer Support,Lead Support Associate,4,Hyderabad,Diploma,2024-09-18,,Active,1542000,3,60,49,7
+EMP1785,Kavya Shah,Female,2003-03-14,23,Engineering,Junior Software Engineer,1,Hyderabad,Master's,2025-09-06,,Active,525000,5,77,47,2
+EMP1786,Aarav Mehta,Male,1990-12-12,35,Marketing,Marketing Specialist,2,Pune,Bachelor's,2022-10-01,2023-03-09,Terminated,773000,3,73,16,7
+EMP1787,Joseph Iyer,Male,1996-02-12,30,Human Resources,Junior HR Specialist,1,Mumbai,Bachelor's,2018-04-11,,Active,543000,3,66,47,4
+EMP1788,Siddharth Menon,Male,1987-08-06,39,Finance,Senior Financial Analyst,3,Delhi,Master's,2015-11-30,,Active,1207000,4,73,37,4
+EMP1789,Imran Mehta,Male,1998-12-13,27,Operations,Operations Analyst,2,Pune,Doctorate,2021-02-10,,Active,629000,3,83,28,3
+EMP1790,Fatima Chatterjee,Female,1992-09-26,34,Human Resources,HR Specialist,2,Bengaluru,Master's,2018-12-01,,Active,698000,5,66,22,1
+EMP1791,Nikhil Mehta,Male,1992-09-24,34,Operations,Senior Operations Analyst,3,Chennai,Bachelor's,2019-10-07,,Active,875000,3,74,47,7
+EMP1792,Manish Reddy,Male,1998-11-15,28,Sales,Senior Sales Executive,3,Hyderabad,Bachelor's,2025-12-27,,Active,1251000,3,68,29,3
+EMP1793,Rahul Rao,Male,1990-04-12,36,Engineering,Software Engineer,2,Hyderabad,Master's,2020-11-14,,Active,905000,5,79,49,4
+EMP1794,Kavya Fernandes,Female,1985-06-10,41,Operations,Lead Operations Analyst,4,Mumbai,Master's,2025-06-28,,Active,1414000,3,73,41,2
+EMP1795,Rohan Rao,Male,2003-09-27,23,Engineering,Junior Software Engineer,1,Hyderabad,Master's,2025-12-03,,Active,495000,4,80,25,2
+EMP1796,Fatima Kaur,Female,1991-09-06,35,Sales,Lead Sales Executive,4,Delhi,Master's,2016-10-03,,Active,1360000,3,97,10,6
+EMP1797,Sneha Joshi,Female,1990-10-21,36,Operations,Senior Operations Analyst,3,Delhi,Bachelor's,2014-02-19,,Active,913000,5,81,20,5
+EMP1798,Siddharth Nair,Male,1994-01-11,32,Customer Support,Junior Support Associate,1,Chennai,Diploma,2022-08-30,,Active,333000,3,60,46,5
+EMP1799,Ananya Fernandes,Female,2002-02-14,24,Operations,Junior Operations Analyst,1,Pune,Bachelor's,2024-04-27,,Active,396000,4,83,30,8
+EMP1800,Siddharth Bose,Male,2000-07-30,26,Engineering,Senior Software Engineer,3,Mumbai,Bachelor's,2026-06-21,,Active,1463000,3,64,34,3
+EMP1801,Joseph Singh,Male,1993-03-12,33,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2025-06-03,,Active,864000,3,87,34,7
+EMP1802,Karan Mehta,Male,1988-08-25,38,Customer Support,Support Associate,2,Chennai,Bachelor's,2021-11-20,,Active,561000,2,60,51,6
+EMP1803,Aditya Patel,Male,1977-08-02,49,Operations,Senior Operations Analyst,3,Pune,Bachelor's,2024-11-16,,Active,1078000,3,66,32,1
+EMP1804,Aarav Khan,Male,1997-05-06,29,Marketing,Marketing Specialist,2,Mumbai,Bachelor's,2019-06-05,,Active,630000,3,68,33,3
+EMP1805,Imran Bose,Male,1989-01-02,37,Human Resources,HR Specialist,2,Mumbai,Master's,2019-07-04,,Active,735000,5,99,20,0
+EMP1806,Riya Khan,Female,1991-09-09,35,Finance,Senior Financial Analyst,3,Mumbai,Bachelor's,2025-06-30,,Active,1313000,3,71,34,3
+EMP1807,Karan Sharma,Male,2001-10-24,25,Operations,Junior Operations Analyst,1,Mumbai,Bachelor's,2024-04-24,,Active,410000,4,66,43,3
+EMP1808,Ananya Nair,Female,1996-05-25,30,Operations,Junior Operations Analyst,1,Bengaluru,Master's,2026-07-07,,Active,400000,2,56,26,3
+EMP1809,Karan Rao,Male,1996-05-11,30,Sales,Senior Sales Executive,3,Mumbai,Bachelor's,2025-10-20,,Active,1199000,4,82,44,1
+EMP1810,Isha Fernandes,Female,1987-12-15,38,Customer Support,Support Associate,2,Delhi,Bachelor's,2015-04-17,,Active,498000,4,60,48,3
+EMP1811,Imran Rao,Male,1985-03-19,41,Human Resources,Lead HR Specialist,4,Delhi,Master's,2014-10-16,,Active,1810000,4,78,37,4
+EMP1812,Imran Iyer,Male,1978-01-25,48,Sales,Lead Sales Executive,4,Chennai,Master's,2025-03-24,,Active,1804000,4,83,35,7
+EMP1813,Sneha Shah,Female,1983-08-11,43,Sales,Lead Sales Executive,4,Mumbai,Bachelor's,2012-09-02,,Active,1976000,4,87,34,2
+EMP1814,Arjun Kulkarni,Male,2004-03-18,22,Operations,Junior Operations Analyst,1,Bengaluru,Bachelor's,2026-09-15,,Active,405000,4,77,36,12
+EMP1815,Isha Kulkarni,Female,1979-10-26,47,Engineering,Head - Software Engineer,5,Pune,Diploma,2014-10-25,,Active,3438000,4,72,34,5
+EMP1816,Rohan Kulkarni,Male,2004-05-17,22,Finance,Junior Financial Analyst,1,Chennai,Master's,2026-04-18,,Active,449000,4,79,49,8
+EMP1817,Aarav Chatterjee,Male,2004-10-09,22,Finance,Financial Analyst,2,Mumbai,Bachelor's,2026-04-27,,Active,1035000,4,65,51,3
+EMP1818,Arjun Joshi,Male,1992-08-12,34,Engineering,Lead Software Engineer,4,Hyderabad,Bachelor's,2021-05-20,,Active,2483000,3,73,22,5
+EMP1819,Rahul Singh,Male,1999-06-08,27,Marketing,Junior Marketing Specialist,1,Delhi,Bachelor's,2023-02-10,,Active,383000,2,58,23,7
+EMP1820,Rohan Kaur,Male,1990-02-16,36,Sales,Senior Sales Executive,3,Delhi,Bachelor's,2024-12-30,,Active,1262000,4,60,42,4
+EMP1821,Pooja Khan,Female,1991-09-22,35,Customer Support,Support Associate,2,Pune,Bachelor's,2025-03-26,,Active,611000,3,81,25,3
+EMP1822,Karan Iyer,Male,1997-05-26,29,Sales,Sales Executive,2,Delhi,Diploma,2022-02-08,,Active,908000,5,94,27,5
+EMP1823,Karan Bose,Male,1989-05-02,37,Finance,Senior Financial Analyst,3,Hyderabad,Bachelor's,2020-06-18,,Active,1295000,4,82,32,4
+EMP1824,Priya Khan,Female,1990-09-10,36,Operations,Senior Operations Analyst,3,Mumbai,Master's,2022-11-23,,Active,1105000,1,41,42,9
+EMP1825,Aarav Kulkarni,Male,1993-04-20,33,Operations,Junior Operations Analyst,1,Mumbai,Bachelor's,2024-06-05,,Active,400000,3,96,34,1
+EMP1826,Aditya Khan,Male,1996-10-09,30,Sales,Junior Sales Executive,1,Chennai,Master's,2025-11-03,,Active,402000,4,70,53,5
+EMP1827,Manish Kaur,Male,1989-04-21,37,Engineering,Lead Software Engineer,4,Pune,Bachelor's,2012-10-09,,Active,2380000,4,87,55,1
+EMP1828,Pooja Shah,Female,1994-05-02,32,Customer Support,Junior Support Associate,1,Bengaluru,Bachelor's,2017-12-25,,Active,307000,3,80,21,5
+EMP1829,Priya Rao,Female,2002-02-03,24,Sales,Junior Sales Executive,1,Mumbai,Bachelor's,2025-12-22,,Active,422000,2,73,30,2
+EMP1830,Ananya Nair,Female,1998-09-02,28,Marketing,Junior Marketing Specialist,1,Bengaluru,Bachelor's,2022-07-09,,Active,407000,4,73,12,4
+EMP1831,Vivaan Chatterjee,Male,1992-12-13,33,Finance,Lead Financial Analyst,4,Pune,Bachelor's,2025-09-06,,Active,2352000,1,78,24,10
+EMP1832,Vivaan Reddy,Male,1990-04-01,36,Operations,Operations Analyst,2,Mumbai,Master's,2026-03-18,,Active,539000,4,67,20,2
+EMP1833,Pooja Patel,Female,1988-01-12,38,Sales,Sales Executive,2,Mumbai,Master's,2014-04-09,,Active,731000,5,87,31,4
+EMP1834,Neha Nair,Female,1997-11-12,29,Engineering,Software Engineer,2,Mumbai,Bachelor's,2019-05-06,,Active,764000,4,59,32,3
+EMP1835,Maria Khan,Female,1994-10-11,32,Marketing,Marketing Specialist,2,Chennai,Master's,2022-04-10,2025-08-23,Terminated,629000,4,76,21,6
+EMP1836,Karan Das,Male,1993-12-31,32,Customer Support,Support Associate,2,Hyderabad,Master's,2018-10-22,,Active,471000,3,85,14,7
+EMP1837,Aditya Khan,Male,1997-09-11,29,Operations,Junior Operations Analyst,1,Hyderabad,Master's,2026-05-31,2026-07-31,Terminated,372000,3,66,36,3
+EMP1838,Meera Shah,Female,1994-11-12,32,Engineering,Software Engineer,2,Mumbai,Master's,2025-08-30,,Active,982000,2,67,37,5
+EMP1839,Maria Das,Female,1989-01-12,37,Finance,Lead Financial Analyst,4,Pune,Bachelor's,2026-06-09,,Active,2277000,4,64,49,3
+EMP1840,Nikhil Patel,Male,1999-05-13,27,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2022-05-16,2024-12-16,Terminated,860000,3,74,34,6
+EMP1841,Rohan Kaur,Male,1992-01-28,34,Marketing,Junior Marketing Specialist,1,Chennai,Bachelor's,2014-10-13,,Active,464000,3,90,13,8
+EMP1842,Fatima Fernandes,Female,1974-02-15,52,Engineering,Head - Software Engineer,5,Pune,Master's,2021-05-06,,Active,3733000,5,67,32,3
+EMP1843,Aditya Nair,Male,1990-09-13,36,Marketing,Marketing Specialist,2,Delhi,Bachelor's,2026-01-20,,Active,801000,3,70,16,4
+EMP1844,Pooja Khan,Female,1995-03-27,31,Marketing,Marketing Specialist,2,Delhi,Bachelor's,2019-02-12,2019-06-20,Terminated,646000,3,73,22,4
+EMP1845,Ananya Joshi,Female,1993-08-22,33,Engineering,Software Engineer,2,Mumbai,Bachelor's,2018-07-01,,Active,925000,4,73,39,2
+EMP1846,Riya Joshi,Female,1997-05-05,29,Marketing,Marketing Specialist,2,Pune,Master's,2021-10-07,,Active,825000,2,57,30,3
+EMP1847,Sneha Nair,Female,1998-01-03,28,Operations,Junior Operations Analyst,1,Pune,Master's,2024-12-29,,Active,333000,3,77,46,8
+EMP1848,Imran Bose,Male,1996-08-14,30,Operations,Senior Operations Analyst,3,Mumbai,Bachelor's,2024-08-07,,Active,1084000,4,65,28,4
+EMP1849,Maria Khan,Female,1996-05-22,30,Operations,Junior Operations Analyst,1,Bengaluru,Bachelor's,2018-02-07,,Active,351000,3,67,34,4
+EMP1850,Ananya Chatterjee,Female,1987-09-09,39,Customer Support,Lead Support Associate,4,Hyderabad,Diploma,2014-06-24,,Active,1540000,2,68,39,8
+EMP1851,Isha Iyer,Female,1994-08-12,32,Operations,Senior Operations Analyst,3,Chennai,Bachelor's,2023-10-07,,Active,1002000,4,72,25,5
+EMP1852,Isha Reddy,Female,1994-01-12,32,Marketing,Marketing Specialist,2,Hyderabad,Bachelor's,2020-02-25,2024-07-10,Terminated,641000,3,78,41,2
+EMP1853,Joseph Reddy,Male,1997-08-22,29,Human Resources,HR Specialist,2,Delhi,Master's,2018-12-21,,Active,785000,3,75,48,0
+EMP1854,Isha Shah,Female,1992-11-28,34,Human Resources,Junior HR Specialist,1,Hyderabad,Bachelor's,2023-04-27,2026-05-17,Terminated,319000,5,94,20,0
+EMP1855,Sneha Gupta,Female,1990-11-23,36,Customer Support,Support Associate,2,Mumbai,Bachelor's,2020-12-13,,Active,578000,4,67,20,0
+EMP1856,Riya Kulkarni,Female,1995-08-31,31,Customer Support,Senior Support Associate,3,Bengaluru,Diploma,2022-07-15,,Active,767000,4,77,51,4
+EMP1857,Sneha Bose,Female,1994-11-23,32,Sales,Junior Sales Executive,1,Delhi,Bachelor's,2025-04-01,,Active,380000,3,69,14,5
+EMP1858,Ananya Mehta,Female,1998-02-28,28,Operations,Junior Operations Analyst,1,Mumbai,Master's,2020-04-09,,Active,454000,3,83,37,9
+EMP1859,Fatima Iyer,Female,1990-10-31,36,Human Resources,Head - HR Specialist,5,Bengaluru,Bachelor's,2022-11-01,,Active,3159000,5,78,41,2
+EMP1860,Isha Sharma,Female,1983-07-27,43,Human Resources,Head - HR Specialist,5,Chennai,Bachelor's,2013-06-03,,Active,3130000,4,86,44,3
+EMP1861,Siddharth Singh,Male,1994-06-30,32,Sales,Senior Sales Executive,3,Mumbai,Diploma,2020-03-02,,Active,987000,4,74,22,3
+EMP1862,Rahul Bose,Male,1998-06-24,28,Marketing,Junior Marketing Specialist,1,Mumbai,Diploma,2023-10-30,,Active,501000,4,56,29,1
+EMP1863,Priya Mehta,Female,1992-12-23,33,Operations,Junior Operations Analyst,1,Delhi,Bachelor's,2018-12-10,,Active,377000,4,87,13,2
+EMP1864,Siddharth Fernandes,Male,1988-08-25,38,Customer Support,Support Associate,2,Pune,Bachelor's,2024-06-27,,Active,516000,4,77,15,4
+EMP1865,Priya Patel,Female,1981-09-07,45,Sales,Lead Sales Executive,4,Hyderabad,Bachelor's,2024-06-04,,Active,2217000,2,82,41,4
+EMP1866,Meera Verma,Female,1984-06-05,42,Human Resources,Senior HR Specialist,3,Pune,Diploma,2018-10-19,,Active,1226000,3,74,38,4
+EMP1867,Diya Bose,Female,2000-12-13,25,Sales,Junior Sales Executive,1,Chennai,Bachelor's,2025-06-07,,Active,427000,3,91,24,3
+EMP1868,Aarav Kaur,Male,1988-03-23,38,Engineering,Software Engineer,2,Pune,Diploma,2021-07-11,,Active,981000,4,84,50,10
+EMP1869,Arjun Fernandes,Male,1993-09-16,33,Operations,Junior Operations Analyst,1,Hyderabad,Diploma,2025-06-19,,Active,344000,3,56,43,8
+EMP1870,Fatima Mehta,Female,1987-12-31,38,Customer Support,Senior Support Associate,3,Pune,Bachelor's,2012-07-05,,Active,727000,4,88,20,4
+EMP1871,Arjun Kulkarni,Male,2000-06-01,26,Engineering,Software Engineer,2,Delhi,Bachelor's,2025-11-26,,Active,1036000,3,61,35,5
+EMP1872,Priya Patel,Female,1993-12-30,32,Finance,Financial Analyst,2,Bengaluru,Diploma,2016-03-12,,Active,767000,1,72,11,6
+EMP1873,Rahul Joshi,Male,1981-07-12,45,Operations,Lead Operations Analyst,4,Delhi,Bachelor's,2024-03-29,,Active,1325000,5,76,29,2
+EMP1874,Karan Sharma,Male,1985-01-22,41,Engineering,Senior Software Engineer,3,Hyderabad,Bachelor's,2013-08-26,,Active,1558000,3,74,51,5
+EMP1875,Nikhil Gupta,Male,1974-01-23,52,Engineering,Head - Software Engineer,5,Pune,Bachelor's,2013-05-30,2016-06-01,Terminated,3843000,3,92,41,7
+EMP1876,Priya Chatterjee,Female,2002-09-09,24,Engineering,Junior Software Engineer,1,Pune,Diploma,2025-09-10,,Active,575000,3,80,45,8
+EMP1877,Nikhil Verma,Male,1992-04-13,34,Engineering,Junior Software Engineer,1,Chennai,Master's,2016-07-06,,Active,650000,3,60,44,3
+EMP1878,Rahul Fernandes,Male,1983-12-10,42,Marketing,Marketing Specialist,2,Hyderabad,Diploma,2016-01-29,,Active,573000,5,80,18,0
+EMP1879,Arjun Kaur,Male,1989-02-23,37,Human Resources,Senior HR Specialist,3,Hyderabad,Master's,2020-04-07,,Active,989000,3,77,42,5
+EMP1880,Fatima Verma,Female,1971-05-30,55,Sales,Head - Sales Executive,5,Hyderabad,Master's,2021-09-07,,Active,2762000,2,64,34,5
+EMP1881,Priya Shah,Female,1987-11-19,39,Human Resources,HR Specialist,2,Pune,Diploma,2024-02-14,2026-01-23,Terminated,685000,2,53,26,8
+EMP1882,Rohan Chatterjee,Male,1994-09-28,32,Finance,Financial Analyst,2,Delhi,Bachelor's,2025-02-20,,Active,702000,4,95,21,2
+EMP1883,Arjun Kulkarni,Male,1991-02-14,35,Marketing,Marketing Specialist,2,Bengaluru,Master's,2017-10-18,,Active,851000,3,69,45,13
+EMP1884,Isha Nair,Female,1982-11-08,44,Customer Support,Senior Support Associate,3,Chennai,Bachelor's,2020-08-16,,Active,738000,4,68,30,1
+EMP1885,Manish Patel,Male,1992-04-25,34,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2016-12-27,,Active,1069000,3,68,45,1
+EMP1886,Joseph Singh,Male,2001-07-25,25,Finance,Junior Financial Analyst,1,Hyderabad,Master's,2023-08-04,,Active,364000,3,74,33,6
+EMP1887,Rahul Reddy,Male,1999-08-24,27,Sales,Junior Sales Executive,1,Hyderabad,Master's,2022-11-04,,Active,470000,3,72,40,2
+EMP1888,Karan Bose,Male,1990-01-05,36,Sales,Head - Sales Executive,5,Delhi,Bachelor's,2014-01-02,2015-04-22,Terminated,3810000,3,77,28,4
+EMP1889,Diya Singh,Female,2000-04-21,26,Finance,Financial Analyst,2,Bengaluru,Bachelor's,2022-06-03,,Active,826000,4,75,43,6
+EMP1890,Joseph Kulkarni,Male,1993-08-15,33,Human Resources,HR Specialist,2,Pune,Bachelor's,2021-10-29,,Active,705000,3,90,29,7
+EMP1891,Rohan Bose,Male,1996-03-08,30,Marketing,Marketing Specialist,2,Chennai,Bachelor's,2018-10-09,,Active,712000,4,73,35,3
+EMP1892,Fatima Kulkarni,Female,1988-06-21,38,Human Resources,Senior HR Specialist,3,Bengaluru,Diploma,2023-08-23,,Active,982000,3,71,46,5
+EMP1893,Siddharth Kulkarni,Male,1994-07-14,32,Customer Support,Support Associate,2,Bengaluru,Bachelor's,2017-10-17,,Active,609000,4,70,44,5
+EMP1894,Rahul Singh,Non-binary,1986-02-07,40,Marketing,Senior Marketing Specialist,3,Mumbai,Master's,2021-03-27,,Active,1210000,4,74,59,4
+EMP1895,Pooja Das,Female,1994-01-01,32,Engineering,Software Engineer,2,Mumbai,Bachelor's,2023-04-15,,Active,840000,2,74,29,4
+EMP1896,Diya Reddy,Female,2002-05-21,24,Engineering,Junior Software Engineer,1,Bengaluru,Bachelor's,2024-06-21,2025-11-27,Terminated,530000,4,71,55,7
+EMP1897,Priya Singh,Female,1985-10-02,41,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2022-02-09,,Active,946000,5,81,35,2
+EMP1898,Nikhil Bose,Male,1979-10-30,47,Marketing,Head - Marketing Specialist,5,Hyderabad,Master's,2024-05-25,,Active,3172000,5,85,44,1
+EMP1899,Pooja Sharma,Non-binary,1999-03-17,27,Sales,Junior Sales Executive,1,Mumbai,Doctorate,2025-04-16,2026-09-15,Terminated,415000,4,76,34,4
+EMP1900,Siddharth Khan,Male,1995-03-16,31,Sales,Junior Sales Executive,1,Bengaluru,Bachelor's,2022-01-28,,Active,352000,3,78,27,3
+EMP1901,Diya Joshi,Female,1994-08-23,32,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2017-11-03,,Active,1350000,4,71,33,3
+EMP1902,Vivaan Chatterjee,Male,1999-03-26,27,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2024-11-06,2024-12-20,Terminated,565000,3,81,19,8
+EMP1903,Vivaan Rao,Male,1978-02-12,48,Operations,Senior Operations Analyst,3,Hyderabad,Bachelor's,2013-12-22,,Active,927000,3,81,47,6
+EMP1904,Sneha Shah,Female,1980-08-31,46,Customer Support,Lead Support Associate,4,Bengaluru,Bachelor's,2021-04-14,,Active,1276000,5,70,15,5
+EMP1905,Nikhil Iyer,Male,1994-01-15,32,Human Resources,Junior HR Specialist,1,Hyderabad,Master's,2018-08-10,2023-06-26,Terminated,447000,4,75,44,3
+EMP1906,Rahul Das,Male,1991-09-22,35,Sales,Sales Executive,2,Hyderabad,Bachelor's,2019-01-25,,Active,788000,3,66,30,5
+EMP1907,Nikhil Kaur,Male,1997-12-09,28,Operations,Operations Analyst,2,Mumbai,Bachelor's,2025-06-06,,Active,654000,4,64,29,7
+EMP1908,Nikhil Patel,Male,1995-04-10,31,Finance,Junior Financial Analyst,1,Delhi,Bachelor's,2019-12-10,,Active,436000,3,58,28,5
+EMP1909,Isha Menon,Non-binary,1982-03-01,44,Customer Support,Head - Support Associate,5,Delhi,Bachelor's,2016-08-02,,Active,2520000,2,63,28,5
+EMP1910,Rohan Bose,Male,1989-12-12,36,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2019-06-02,2022-01-16,Terminated,991000,4,72,20,5
+EMP1911,Fatima Nair,Female,1989-05-13,37,Engineering,Senior Software Engineer,3,Delhi,Master's,2013-06-26,,Active,1326000,2,87,41,10
+EMP1912,Pooja Gupta,Female,1988-10-02,38,Marketing,Senior Marketing Specialist,3,Delhi,Master's,2015-06-12,,Active,1480000,3,69,37,6
+EMP1913,Vivaan Iyer,Male,1997-02-07,29,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2020-09-08,,Active,942000,4,73,11,1
+EMP1914,Imran Nair,Male,1989-04-19,37,Operations,Senior Operations Analyst,3,Hyderabad,Diploma,2025-06-04,2025-11-13,Terminated,996000,3,60,39,5
+EMP1915,Imran Reddy,Male,1984-01-14,42,Sales,Senior Sales Executive,3,Hyderabad,Master's,2026-03-09,,Active,975000,3,65,31,3
+EMP1916,Joseph Verma,Male,1998-03-28,28,Operations,Senior Operations Analyst,3,Hyderabad,Master's,2025-10-23,,Active,1008000,2,79,45,9
+EMP1917,Pooja Fernandes,Female,2003-10-22,23,Engineering,Junior Software Engineer,1,Chennai,Master's,2026-06-13,,Active,523000,4,74,37,3
+EMP1918,Pooja Verma,Female,1994-12-09,31,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2024-03-13,,Active,660000,2,55,47,9
+EMP1919,Karan Rao,Male,1991-11-26,35,Engineering,Software Engineer,2,Pune,Master's,2024-05-09,,Active,926000,4,78,29,6
+EMP1920,Joseph Khan,Male,1991-04-30,35,Engineering,Senior Software Engineer,3,Bengaluru,Bachelor's,2017-05-17,,Active,1763000,3,62,40,6
+EMP1921,Aditya Iyer,Male,1986-04-27,40,Engineering,Lead Software Engineer,4,Bengaluru,Bachelor's,2023-10-09,,Active,2036000,3,76,18,3
+EMP1922,Ananya Kaur,Female,1984-12-21,41,Customer Support,Senior Support Associate,3,Delhi,Bachelor's,2019-03-26,,Active,824000,3,73,27,1
+EMP1923,Isha Kaur,Female,1987-05-27,39,Customer Support,Support Associate,2,Delhi,Master's,2014-04-25,,Active,463000,2,62,35,4
+EMP1924,Imran Chatterjee,Male,1989-07-27,37,Human Resources,Head - HR Specialist,5,Mumbai,Bachelor's,2013-08-27,,Active,2669000,1,44,47,10
+EMP1925,Rahul Mehta,Male,2002-04-11,24,Sales,Junior Sales Executive,1,Pune,Diploma,2023-12-07,,Active,471000,1,48,28,10
+EMP1926,Imran Kaur,Male,1986-05-17,40,Customer Support,Senior Support Associate,3,Chennai,Master's,2024-10-11,,Active,773000,3,75,17,4
+EMP1927,Sneha Das,Female,1996-09-17,30,Sales,Sales Executive,2,Delhi,Diploma,2020-04-12,2023-11-07,Terminated,774000,3,77,21,7
+EMP1928,Kavya Verma,Female,1987-01-26,39,Engineering,Lead Software Engineer,4,Mumbai,Bachelor's,2012-09-29,2024-08-23,Terminated,2040000,5,49,37,1
+EMP1929,Fatima Shah,Female,1981-08-15,45,Customer Support,Senior Support Associate,3,Delhi,Doctorate,2023-03-29,2026-03-24,Terminated,846000,2,77,25,8
+EMP1930,Manish Shah,Male,1992-05-17,34,Engineering,Senior Software Engineer,3,Pune,Bachelor's,2017-11-20,,Active,1502000,3,51,40,4
+EMP1931,Nikhil Bose,Male,1997-07-24,29,Customer Support,Junior Support Associate,1,Bengaluru,Master's,2023-12-28,,Active,283000,3,49,34,4
+EMP1932,Riya Joshi,Female,1987-07-08,39,Engineering,Lead Software Engineer,4,Hyderabad,Master's,2025-07-11,,Active,1981000,4,76,48,4
+EMP1933,Kavya Shah,Female,2004-06-01,22,Engineering,Software Engineer,2,Pune,Bachelor's,2026-02-03,,Active,894000,3,55,47,4
+EMP1934,Siddharth Verma,Male,2004-07-02,22,Engineering,Junior Software Engineer,1,Mumbai,Bachelor's,2026-08-28,,Active,641000,4,76,55,5
+EMP1935,Sneha Das,Female,1994-10-11,32,Sales,Senior Sales Executive,3,Bengaluru,Bachelor's,2021-04-17,2023-02-20,Terminated,1269000,3,68,49,6
+EMP1936,Joseph Das,Male,2002-11-29,24,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2026-07-20,2026-11-27,Terminated,559000,5,80,26,2
+EMP1937,Aarav Kaur,Male,1991-04-01,35,Customer Support,Support Associate,2,Hyderabad,Master's,2023-03-08,2024-04-08,Terminated,549000,3,56,43,8
+EMP1938,Aarav Fernandes,Male,1983-06-20,43,Engineering,Software Engineer,2,Mumbai,Bachelor's,2012-06-10,,Active,977000,5,80,42,1
+EMP1939,Neha Bose,Female,2004-05-12,22,Sales,Junior Sales Executive,1,Pune,Bachelor's,2026-09-23,,Active,450000,5,100,35,0
+EMP1940,Rohan Kaur,Male,1992-10-08,34,Engineering,Senior Software Engineer,3,Mumbai,Bachelor's,2021-02-16,2022-01-15,Terminated,1866000,3,86,37,4
+EMP1941,Arjun Singh,Male,1991-10-15,35,Engineering,Senior Software Engineer,3,Mumbai,Master's,2019-02-05,2026-02-27,Terminated,1642000,3,61,41,9
+EMP1942,Maria Kulkarni,Female,1997-06-24,29,Operations,Senior Operations Analyst,3,Bengaluru,Bachelor's,2020-12-01,,Active,1050000,3,70,46,5
+EMP1943,Ananya Chatterjee,Female,1980-05-03,46,Engineering,Senior Software Engineer,3,Hyderabad,Bachelor's,2021-12-05,,Active,1420000,4,79,52,3
+EMP1944,Imran Patel,Male,1995-11-29,31,Finance,Financial Analyst,2,Hyderabad,Bachelor's,2022-10-01,,Active,759000,3,75,44,5
+EMP1945,Rohan Patel,Male,1988-04-09,38,Customer Support,Junior Support Associate,1,Delhi,Bachelor's,2017-07-15,,Active,363000,4,82,30,2
+EMP1946,Joseph Chatterjee,Male,1996-08-19,30,Customer Support,Senior Support Associate,3,Delhi,Bachelor's,2018-08-31,2024-02-22,Terminated,787000,4,74,55,6
+EMP1947,Rahul Kulkarni,Male,2003-09-09,23,Finance,Senior Financial Analyst,3,Bengaluru,Bachelor's,2024-12-17,,Active,1103000,3,74,35,6
+EMP1948,Isha Sharma,Female,1998-08-18,28,Marketing,Marketing Specialist,2,Bengaluru,Bachelor's,2021-05-27,2021-10-29,Terminated,794000,3,71,28,4
+EMP1949,Imran Kulkarni,Male,1985-03-22,41,Finance,Financial Analyst,2,Chennai,Bachelor's,2022-10-14,,Active,641000,1,69,45,9
+EMP1950,Rahul Kulkarni,Male,1992-06-17,34,Operations,Senior Operations Analyst,3,Mumbai,Bachelor's,2019-04-25,,Active,937000,5,74,22,2
+EMP1951,Aditya Bose,Male,1990-04-01,36,Sales,Sales Executive,2,Pune,Master's,2025-11-12,,Active,752000,4,55,50,3
+EMP1952,Nikhil Kulkarni,Male,2000-10-28,26,Human Resources,HR Specialist,2,Chennai,Diploma,2024-05-01,,Active,879000,3,65,46,6
+EMP1953,Rahul Rao,Male,1991-09-17,35,Marketing,Junior Marketing Specialist,1,Bengaluru,Master's,2020-01-22,2024-01-26,Terminated,414000,5,71,27,1
+EMP1954,Siddharth Sharma,Male,1997-11-10,29,Engineering,Junior Software Engineer,1,Hyderabad,Bachelor's,2020-02-27,2021-02-04,Terminated,450000,3,77,25,4
+EMP1955,Ananya Chatterjee,Female,1987-10-27,39,Engineering,Senior Software Engineer,3,Mumbai,Bachelor's,2012-05-10,,Active,1341000,3,61,37,8
+EMP1956,Pooja Verma,Female,1994-02-19,32,Customer Support,Junior Support Associate,1,Bengaluru,Master's,2021-12-09,,Active,275000,3,83,44,4
+EMP1957,Joseph Singh,Male,1996-04-01,30,Sales,Junior Sales Executive,1,Mumbai,Bachelor's,2020-03-25,,Active,420000,3,81,35,8
+EMP1958,Neha Fernandes,Female,1991-05-31,35,Sales,Lead Sales Executive,4,Mumbai,Diploma,2025-09-15,,Active,1857000,3,82,44,8
+EMP1959,Isha Chatterjee,Female,1991-06-02,35,Engineering,Senior Software Engineer,3,Chennai,Doctorate,2019-03-23,,Active,1411000,4,86,20,4
+EMP1960,Kavya Bose,Female,1987-06-13,39,Engineering,Senior Software Engineer,3,Chennai,Bachelor's,2025-02-23,,Active,1395000,3,60,35,5
+EMP1961,Pooja Menon,Female,1993-04-13,33,Marketing,Junior Marketing Specialist,1,Hyderabad,Bachelor's,2024-10-12,,Active,443000,3,84,13,6
+EMP1962,Joseph Iyer,Male,1989-03-10,37,Engineering,Senior Software Engineer,3,Delhi,Bachelor's,2020-10-28,,Active,1392000,2,72,37,6
+EMP1963,Siddharth Nair,Male,1990-08-19,36,Engineering,Software Engineer,2,Delhi,Bachelor's,2013-07-08,,Active,830000,5,93,43,0
+EMP1964,Rahul Gupta,Male,2001-07-13,25,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2024-04-11,,Active,559000,3,75,7,4
+EMP1965,Ananya Bose,Female,1985-04-30,41,Operations,Lead Operations Analyst,4,Mumbai,Bachelor's,2019-09-12,,Active,1371000,4,79,51,5
+EMP1966,Diya Chatterjee,Female,2000-09-07,26,Marketing,Marketing Specialist,2,Pune,Diploma,2026-06-15,,Active,839000,2,55,55,7
+EMP1967,Diya Reddy,Female,2004-11-23,22,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2026-03-21,,Active,716000,3,53,33,2
+EMP1968,Isha Fernandes,Female,1991-03-15,35,Customer Support,Support Associate,2,Chennai,Bachelor's,2026-09-26,,Active,486000,4,92,23,2
+EMP1969,Meera Kaur,Female,1995-01-09,31,Marketing,Marketing Specialist,2,Pune,Master's,2021-06-19,2025-03-10,Terminated,715000,3,71,28,5
+EMP1970,Fatima Sharma,Female,1986-12-28,39,Operations,Operations Analyst,2,Bengaluru,Bachelor's,2019-05-11,,Active,642000,3,78,32,7
+EMP1971,Joseph Nair,Male,2000-04-18,26,Sales,Junior Sales Executive,1,Delhi,Master's,2023-01-08,,Active,449000,5,78,24,2
+EMP1972,Vivaan Sharma,Male,1999-04-21,27,Marketing,Junior Marketing Specialist,1,Hyderabad,Master's,2024-06-21,,Active,520000,3,84,38,5
+EMP1973,Joseph Reddy,Male,1999-09-16,27,Customer Support,Junior Support Associate,1,Chennai,Bachelor's,2021-03-14,,Active,297000,3,77,31,4
+EMP1974,Meera Rao,Female,1994-02-03,32,Finance,Financial Analyst,2,Hyderabad,Doctorate,2016-10-14,,Active,685000,3,67,33,2
+EMP1975,Aarav Menon,Male,1978-10-24,48,Engineering,Senior Software Engineer,3,Bengaluru,Diploma,2013-11-19,,Active,1406000,4,91,14,4
+EMP1976,Diya Sharma,Female,1986-09-06,40,Operations,Senior Operations Analyst,3,Delhi,Diploma,2020-06-17,2024-06-19,Terminated,955000,4,87,22,6
+EMP1977,Siddharth Chatterjee,Male,1979-11-27,47,Operations,Lead Operations Analyst,4,Delhi,Master's,2024-02-22,,Active,1777000,4,75,38,5
+EMP1978,Vivaan Das,Male,1981-09-09,45,Engineering,Lead Software Engineer,4,Chennai,Bachelor's,2019-08-01,,Active,1872000,4,71,10,1
+EMP1979,Fatima Bose,Female,1981-09-21,45,Sales,Lead Sales Executive,4,Pune,Bachelor's,2015-09-17,2025-06-12,Terminated,1859000,3,60,34,8
+EMP1980,Arjun Nair,Male,1975-03-02,51,Customer Support,Lead Support Associate,4,Mumbai,Bachelor's,2012-07-05,,Active,1119000,5,81,31,3
+EMP1981,Karan Patel,Male,1996-01-17,30,Engineering,Software Engineer,2,Delhi,Bachelor's,2026-02-23,,Active,931000,4,89,46,7
+EMP1982,Aarav Nair,Male,1987-12-16,38,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2016-05-02,,Active,577000,3,69,36,2
+EMP1983,Aditya Mehta,Male,1987-06-03,39,Engineering,Software Engineer,2,Mumbai,Bachelor's,2017-01-03,,Active,772000,5,84,45,7
+EMP1984,Meera Mehta,Female,1983-03-02,43,Engineering,Software Engineer,2,Pune,Master's,2022-04-07,,Active,991000,4,77,25,0
+EMP1985,Sneha Joshi,Female,1993-02-21,33,Customer Support,Senior Support Associate,3,Chennai,Bachelor's,2026-07-30,,Active,868000,4,81,12,7
+EMP1986,Vivaan Shah,Male,1992-09-10,34,Sales,Sales Executive,2,Delhi,Bachelor's,2016-02-05,,Active,710000,2,57,46,4
+EMP1987,Rahul Joshi,Male,1999-08-17,27,Engineering,Software Engineer,2,Hyderabad,Bachelor's,2021-02-09,2026-06-15,Terminated,907000,1,65,33,7
+EMP1988,Ananya Singh,Female,2002-09-18,24,Sales,Junior Sales Executive,1,Hyderabad,Bachelor's,2024-07-18,,Active,466000,4,73,19,1
+EMP1989,Riya Menon,Female,2004-04-14,22,Engineering,Software Engineer,2,Bengaluru,Bachelor's,2026-08-08,,Active,993000,4,68,19,5
+EMP1990,Karan Fernandes,Male,1982-08-19,44,Human Resources,Senior HR Specialist,3,Delhi,Bachelor's,2020-01-05,,Active,1025000,4,67,22,2
+EMP1991,Rohan Menon,Male,1986-02-19,40,Engineering,Software Engineer,2,Hyderabad,Master's,2024-02-17,,Active,1091000,2,49,18,5
+EMP1992,Meera Bose,Female,1986-07-17,40,Customer Support,Lead Support Associate,4,Bengaluru,Bachelor's,2018-04-13,,Active,1331000,3,84,27,4
+EMP1993,Sneha Shah,Female,2000-03-23,26,Sales,Sales Executive,2,Chennai,Master's,2026-07-18,,Active,701000,1,73,27,6
+EMP1994,Kavya Chatterjee,Female,2003-11-29,23,Operations,Operations Analyst,2,Pune,Bachelor's,2025-12-12,,Active,752000,3,58,18,5
+EMP1995,Rohan Sharma,Male,1997-09-30,29,Sales,Sales Executive,2,Chennai,Bachelor's,2022-04-22,,Active,626000,3,87,18,2
+EMP1996,Aarav Shah,Male,1979-09-06,47,Sales,Head - Sales Executive,5,Chennai,Bachelor's,2022-03-17,,Active,3141000,4,71,22,4
+EMP1997,Pooja Kulkarni,Female,1995-06-03,31,Sales,Senior Sales Executive,3,Bengaluru,Bachelor's,2024-01-30,,Active,1305000,3,80,42,7
+EMP1998,Meera Fernandes,Female,1987-10-27,39,Engineering,Junior Software Engineer,1,Pune,Bachelor's,2012-01-21,,Active,519000,2,67,36,6
+EMP1999,Rohan Kaur,Male,1995-09-13,31,Human Resources,HR Specialist,2,Chennai,Bachelor's,2025-10-16,,Active,703000,5,88,44,3
+EMP2000,Vivaan Iyer,Male,1989-04-16,37,Engineering,Head - Software Engineer,5,Delhi,Diploma,2012-02-02,,Active,4152000,4,63,31,9

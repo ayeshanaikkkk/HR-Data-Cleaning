@@ -1,0 +1,8 @@
+Department,Headcount,Attrition_Pct,Median_Salary,Avg_Rating,Avg_Engagement
+Customer Support,127,15.7,527000.0,3.39,72.13
+Engineering,301,17.9,946000.0,3.31,69.81
+Finance,89,13.5,854000.0,3.24,71.76
+Human Resources,63,14.3,712000.0,3.28,69.95
+Marketing,102,25.5,713500.0,3.32,73.3
+Operations,146,11.6,676500.0,3.32,71.76
+Sales,172,15.1,794000.0,3.2,71.79
